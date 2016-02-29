@@ -1,7 +1,7 @@
 First copy the solution code (ingest.tar.gz) to the /home/<solution-user> directory. 
 
-    tar –zxvf oni-ingest.tar.gz
-    cd ingest
+    git clone https://github.com/Open-Network-Insight/oni-ingest.git
+    cd oni-ingest
     ...
 
 Two configuration files must be edited:
