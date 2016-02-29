@@ -9,14 +9,14 @@
 * [Installation Guide](Installation Guide)
   * Step 0: Initial Configuration
      * [Configure User Accounts](Configure User Accounts)
-     * [Edit Solution Configuration](Edit Solution Configuration).
+     * [Edit Solution Configuration](Edit Solution Configuration)
      * [Setup HDFS](Setup HDFS)
   * Step 1: Ingest Component Installation
      * [Install Prerequisites](Install Ingest Prerequisites)
      * [Install and Configure Ingest](Install and Configure Ingest)
      * [Validate](Validate ingest)
   * Step 2: Machine Learning
-     * [Install Prerequisites](Install ML Prerequisites).
+     * [Install Prerequisites](Install ML Prerequisites)
      * [Install and Configure ML](Install and Configure ML)
      * [Validate](Validate ML)
   * Step 3: Operational Analytics Component Installation
