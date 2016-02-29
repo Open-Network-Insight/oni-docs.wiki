@@ -24,5 +24,6 @@
      * [Install OA solution](Install OA Solution)
      * [Validate](Validate OA)
 * [User Guide](User Guide)
-  * [Suspicious Connects – Analyst View](Flow Suspicious Connects)
-  * [Threat Investigation Analyst View](Flow Threat Investigation)
+  * [Suspicious Connects – Analyst View](Suspicious Connects)
+  * [Threat Investigation – Analyst View](Threat Investigation)
+  * [Ingest Summary – Analyst View](Ingest Summary)
