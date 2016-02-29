@@ -1,6 +1,6 @@
 On the edge server, copy the oni-ml.tar.gz to the /home/<solution-user>/ directory.  
 
-    [soluser@edge-server]$ git clone https://github.com/Open-Network-Insight/oni-ml.git
+    [soluser@edge-server]$ git clone --recursive https://github.com/Open-Network-Insight/oni-ml.git
     cd oni-ml/oni-lda-c/
     make clean
     make
