@@ -58,11 +58,11 @@ _**Operational Analytics (OA)**_
 
 Multiple subcomponents are required for installation on the Cloudera Manager/Hue server:
 * Jupyter – provides a server for static html and JavaScript, as well as Jupyter notebooks, the key interface and the Hadoop cluster
-* matplotlib (optional) – provides rich charting and plotting within Jupyter notebooks
+* Matplotlib (optional) – provides rich charting and plotting within Jupyter notebooks
 * D3js and other JavaScript libraries – provide dynamic behavior and interactivity in the user
-* interface
+* Interface
 * Solution code – static html, JavaScript, and Jupyter notebooks used to access the operational
-* analytics and information about the system
+* Analytics and information about the system
 * Ops directory structure on the local file system
 
 Some changes may be required on the Hadoop Cluster as well:
