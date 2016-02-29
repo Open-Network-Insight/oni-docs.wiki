@@ -7,7 +7,7 @@ First copy the modified nfdump source code and tshark source code to the /src di
 
     # a GCC compiler is required for this step
     sudo yum -y groupinstall “Development Tools”
-    tar –xvf nfdump_duxburybay.tar.gz
+    git clone https://github.com/Open-Network-Insight/oni-nfdump.git
     cd oni-nfdump
     sudo ./install_nfdump.sh
     cd ..
