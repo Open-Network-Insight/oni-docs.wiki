@@ -8,9 +8,21 @@
 * [Deployment Guide](Deployment Guide)
 * [Installation Guide](Installation Guide)
   * Step 0: Initial Configuration
+     * [Configure User Accounts](Configure User Accounts)
+     * [Edit Solution Configuration](Edit Solution Configuration).
+     * [Setup HDFS](Setup HDFS)
   * Step 1: Ingest Component Installation
+     * [Install Prerequisites](Install Ingest Prerequisites)
+     * [Install and Configure Ingest](Install and Configure Component)
+     * [Validate](Validate ingest)
   * Step 2: Machine Learning
+     * [Install Prerequisites](Install ML Prerequisites).
+     * [Install and Configure ML](Install and Configure Solution)
+     * [Validate](Validate ML)
   * Step 3: Operational Analytics Component Installation
+     * [Install Prerequisites](Install OA Prerequisites).
+     * [Install OA solution](Install OA Solution)
+     * [Validate](Validate OA)
 * [User Guide](User Guide)
   * [Suspicious Connects – Analyst View](Flow Suspicious Connects)
   * [Threat Investigation Analyst View](Flow Threat Investigation)
