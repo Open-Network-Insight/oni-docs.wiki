@@ -6,10 +6,23 @@
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hyrbid Hadoop / Virtual)
 * [Deployment Guide](Deployment Guide)
 * [Installation Guide](Installation Guide)
-  * [Step 0: Initial Configuration](Initial Configuration)
-  * [Step 1: Ingest Component Installation](Ingest Component Installation)
-  * [Step 2: Machine Learning](Machine Learning)
-  * [Step 3: Operational Analytics Component Installation](Operational Analytics Component Installation)
+  * Step 0: Initial Configuration
+     * [Configure User Accounts](Configure User Accounts)
+     * [Edit Solution Configuration](Edit Solution Configuration).
+     * [Setup HDFS](Setup HDFS)
+  * Step 1: Ingest Component Installation
+     * [Install Prerequisites](Install Ingest Prerequisites)
+     * [Install and Configure Ingest](Install and Configure Component)
+     * [Validate](Validate ingest)
+  * Step 2: Machine Learning
+     * [Install Prerequisites](Install ML Prerequisites).
+     * [Install and Configure ML](Install and Configure Solution)
+     * [Validate](Validate ML)
+  * Step 3: Operational Analytics Component Installation
+     * [Install Prerequisites](Install OA Prerequisites).
+     * [Install OA solution](Install OA Solution)
+     * [Validate](Validate OA)
 * [User Guide](User Guide)
-  * [Suspicious Connects – Analyst View](Flow Suspicious Connects)
-  * [Threat Investigation Analyst View](Flow Threat Investigation)
+  * [Suspicious Connects – Analyst View](Suspicious Connects)
+  * [Threat Investigation – Analyst View](Threat Investigation)
+  * [Ingest Summary – Analyst View](Ingest Summary)
