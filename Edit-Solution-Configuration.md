@@ -40,28 +40,28 @@ Below is what the default configuration file looks like:
     SPK_EXEC_MEM='2048m'
 
 The following variables are needed throughout the ML pipeline:	
-* NODES – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …).
-* UINODE – the node that runs the Operational Analytics will run (aka, user interface node).
-* MLNODE- the node that runs the ML pipeline, controlling the other nodes.
-* GWNODE – the node that runs the ingest process.
-* DBNAME – the name of the database used by the solution
-* HUSER – HDFS user path that will be the base path for the solution; this is usually the same user that you created to run the solution
-* DSOURCES – data sources enabled in this installation
-* DFOLDERS – built-in paths for the directory structure in HDFS
-* DPATH – the path to the flow records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
-* HPATH –
-* KRB_AUTH – (default: false) turn Kerberos authentication features on/off
-* KINITPATH=
-* KINITOPTS=
-* KEYTABPATH=
-* KRB_USER=
-* LUSER – the local filesystem path for the solution, ‘/home/<solution-user>/’
-* LPATH – the local path for the ML intermediate and final results, dynamically built when the pipeline runs
-* RPATH – the path on the Operational Analytics node where the pipeline output will be delivered
-* LDAPATH –
-* LIPATH –
-* SPK_EXEC – number of spark executors
-* SPK_EXEC_MEM – size (in MB) of spark executor
+* **NODES** – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …).
+* **UINODE** – the node that runs the Operational Analytics will run (aka, user interface node).
+* **MLNODE**- the node that runs the ML pipeline, controlling the other nodes.
+* **GWNODE** – the node that runs the ingest process.
+* **DBNAME** – the name of the database used by the solution
+* **HUSER** – HDFS user path that will be the base path for the solution; this is usually the same user that you created to run the solution
+* **DSOURCES** – data sources enabled in this installation
+* **DFOLDERS** – built-in paths for the directory structure in HDFS
+* **DPATH** – the path to the flow records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
+* **HPATH** –
+* **KRB_AUTH** – (default: false) turn Kerberos authentication features on/off
+* **KINITPATH** -
+* **KINITOPTS** -
+* **KEYTABPATH** -
+* **KRB_USER** -
+* **LUSER** – the local filesystem path for the solution, ‘/home/<solution-user>/’
+* **LPATH** – the local path for the ML intermediate and final results, dynamically built when the pipeline runs
+* **RPATH** – the path on the Operational Analytics node where the pipeline output will be delivered
+* **LDAPATH** –
+* **LIPATH** –
+* **SPK_EXEC** – number of spark executors
+* **SPK_EXEC_MEM** – size (in MB) of spark executor
 
 
 
