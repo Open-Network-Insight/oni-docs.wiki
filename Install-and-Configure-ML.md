@@ -38,9 +38,9 @@ Build the algorithm code.
 
 Copy the entire ml folder to the primary ML node, the node that will launch the mpiexec command and do the local processing.  For simplicity, this is often the lowest-numbered node in this role.  Log in to the primary ML node.
 
-    [soluser@edge-server]$ scp –r ml node-04:/home/**_soluser_**/.
+    [soluser@edge-server]$ scp –r ml node-04:/home/"soluser"/.
     [soluser@edge-server]$ ssh node-04
-    [soluser@node-04]$cd /home/soluser/ml
+    [soluser@node-04]$cd /home/"soluser"/ml
 
 The completed and configured ML pipeline needs to be copied to all the nodes.  The script install_ml.sh does this with the help of the NODES variable
 
