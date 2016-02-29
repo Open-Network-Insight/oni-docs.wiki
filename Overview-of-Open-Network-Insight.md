@@ -14,4 +14,4 @@ While inspecting specific, unique flows of data that may be important for indivi
 
 The Open Network Insight solution is intended to support this strategy by focusing on “hard security problems” – detecting events such as lateral movement, side-channel data escapes, insider issues, or stealthy behavior in general. It can be deployed incrementally to realize immediate ROI, but is also meant to support an organization’s growth and maturity to achieve complete threat visibility as part of its protection strategy. The chart below compares a growth in investment in storage and compute to the level of detection that can be realized.
 
-![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/overview_perimeters.png)
+![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/overview_perimeters.bmp)
