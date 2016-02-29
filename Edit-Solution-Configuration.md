@@ -1,6 +1,6 @@
 **Edit <solution>.conf** Copy the template config file to /etc and then edit it for your machine configuration.  We recommend only changing the HUSER, UINODE, LUSER, and NODES variables.
 
-    [soluser@node-04]$ tar xvf oni-setup.tar.gz
+    [soluser@node-04]$ git clone  https://github.com/Open-Network-Insight/oni-setup.git
     [soluser@node-04]$ cd setup 
     [soluser@node-04 setup]$ sudo cp <solution>.conf /etc/.
     [soluser@node-04 setup]$ sudo vim /etc/<solution>.conf
@@ -55,7 +55,7 @@ The following variables are needed throughout the ML pipeline:
 * **KINITOPTS** -
 * **KEYTABPATH** -
 * **KRB_USER** -
-* **LUSER** – the local filesystem path for the solution, ‘/home/<solution-user>/’
+* **LUSER** – the local filesystem path for the solution, ‘/home/_**solution-user**_/’
 * **LPATH** – the local path for the ML intermediate and final results, dynamically built when the pipeline runs
 * **RPATH** – the path on the Operational Analytics node where the pipeline output will be delivered
 * **LDAPATH** –
