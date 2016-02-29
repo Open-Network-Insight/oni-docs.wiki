@@ -6,6 +6,6 @@ The installation section contains the detailed steps to build, install, and conf
    * [Configure User Accounts](Configure User Accounts)
    * [Edit Solution Configuration](Edit Solution Configuration).
    * [Setup HDFS](Setup HDFS)
-* [Step 1: Ingest Component Installation](Ingest Component Installation)
-* [Step 2: Machine Learning](Machine Learning)
-* [Step 3: Operational Analytics Component Installation](Operational Analytics Component Installation)
+* Step 1: Ingest Component Installation
+* Step 2: Machine Learning
+* Step 3: Operational Analytics Component Installation
