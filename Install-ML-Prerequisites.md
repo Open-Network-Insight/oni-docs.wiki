@@ -24,9 +24,6 @@ A development version of MPI will be required on the machine where you build the
     make install |& tee mi.txt
     #TBD creat path variables and sh
 
-**Install Intel MPI**
-
-TBD
 
 
 
