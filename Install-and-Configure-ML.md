@@ -1,17 +1,17 @@
 On the edge server, copy the oni-ml.tar.gz to the /home/<solution-user>/ directory.  
 
-    [soluser@edge-server]$ tar –zxvf oni-ml-tar.gz
-    cd ml/lda-c-parallel/
+    [soluser@edge-server]$ git clone https://github.com/Open-Network-Insight/oni-ml.git
+    cd oni-ml/oni-lda-c/
     make clean
     make
 
 **Edit machinefile**.This file tells the MPI engine how many workers will be created and on which host.
 
-    [soluser@edge-server]$ vim /lda-c-parallel/machinefile
+    [soluser@edge-server]$ vim /oni-lda-c/machinefile
 
 Modify the machine file to contain the exact same nodes that you used for the NODES environment variable, along with the number of workers.  The file will have the same format (watch the ‘:’):
 
-    [soluser@edge-server]$ cat /lda-c-parallel/machinefile 
+    [soluser@edge-server]$ cat /oni-lda-c/machinefile 
     Host1:5
     Host2:5
     Host3:5
@@ -32,13 +32,13 @@ You must also update the ml_ops.sh script with the total number of workers.  For
 
 Build the algorithm code.
 
-    cd ml/lda-c-parallel/
+    cd oni-ml/oni-lda-c/
     [soluser@edge-server]$
     make
 
 Copy the entire ml folder to the primary ML node, the node that will launch the mpiexec command and do the local processing.  For simplicity, this is often the lowest-numbered node in this role.  Log in to the primary ML node.
 
-    [soluser@edge-server]$ scp –r ml node-04:/home/<soluser>/.
+    [soluser@edge-server]$ scp –r ml node-04:/home/**_soluser_**/.
     [soluser@edge-server]$ ssh node-04
     [soluser@node-04]$cd /home/soluser/ml
 
