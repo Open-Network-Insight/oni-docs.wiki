@@ -14,6 +14,6 @@ For unattended execution of the ML pipeline, public key authentication will be r
     …..
     [soluser@node04] ssh-copy-id soluser@node15
 
-The sample above assumes that the <solution-user> is “soluser” and there are 12 nodes used for ML.  Now do the same for the UI node.
+The sample above assumes that the _**solution-user**_ is “soluser” and there are 12 nodes used for ML.  Now do the same for the UI node.
 
     [soluser@node04] ssh-copy-id soluser@node03
