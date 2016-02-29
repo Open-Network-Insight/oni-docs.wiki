@@ -1,4 +1,4 @@
-1. Log in to the analyst view for suspicious connects: [http://<server-ip>:8889/files/index_sconnects.html](http://<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review. Your view should now look like this:
+1. Log in to the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review. Your view should now look like this:
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.png)   
 
