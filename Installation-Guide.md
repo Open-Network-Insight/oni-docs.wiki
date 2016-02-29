@@ -7,5 +7,8 @@ The installation section contains the detailed steps to build, install, and conf
    * [Edit Solution Configuration](Edit Solution Configuration).
    * [Setup HDFS](Setup HDFS)
 * Step 1: Ingest Component Installation
+   * [Install Prerequisites](Install Prerequisites)
+   * [Install and Configure Component](Install and Configure Component)
+   * [Validate](Validate ingest)
 * Step 2: Machine Learning
 * Step 3: Operational Analytics Component Installation
