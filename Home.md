@@ -4,7 +4,7 @@
    * [Technical Overview](Technical Overview)
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
-   * [Deployment Option 2: Hybrid Hadoop / Virtual](Hyrbid Hadoop)
+   * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop Hadoop)
 * [Deployment Guide](Deployment Guide)
 * [Installation Guide](Installation Guide)
   * Step 0: Initial Configuration
