@@ -32,7 +32,7 @@ Install Jupyter to create the notebook server.
     sudo /usr/local/bin/python2.7 setup.py install
     cd ..
 
-There are usually several python modules needed for the notebook server that are not part of a normal python install.  Install these with pip.
+There are several python modules needed for the notebook server that are not part of a normal python install.  Install these with pip.
 
     pip2.7 install pyzmq jinja2 tornado jsonschema numpy
     cd ..
