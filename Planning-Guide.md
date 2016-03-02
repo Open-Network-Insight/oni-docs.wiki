@@ -1,6 +1,6 @@
 **Purpose and Audience**
 
-The planning section provides an understanding of the capabilities and general design of the system. The audience is the anyone tasked with scoping out resources (hardware, software, people) required to install and operate the Open Network Insight solution.
+The planning section provides an understanding of the capabilities and general design of the system. The audience is anyone tasked with scoping out resources (hardware, software, people) required to install and operate the Open Network Insight solution.
 
 **Prerequisites**
 * Cloudera Distribution of Hadoop
