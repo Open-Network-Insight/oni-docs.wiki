@@ -1,16 +1,16 @@
 **Purpose and Audience**
 
-The deployment section provides a summarized view of the installation and recommended locations. The intended audience is the person responsible for leading the install.
+The deployment section provides a summarized view of the installation and recommended locations. The intended audience is the people responsible for leading the installation.
 
 **Component Distribution**
 
-There are three components to the Open Network Insight solution:
+There are three components in the Open Network Insight solution:
 
-* **Ingest** – binary files are captured or transferred onto the Hadoop cluster, where they are transformed and loaded into solution data stores
+* **Ingest** – binary files are captured or transferred into the Hadoop cluster, where they are transformed and loaded into solution data stores
 * **Machine Learning** – machine learning algorithms are used to add additional learning information to the ingest data, which is used to filter and sort raw data.
-* **Operational Analytics** – data output from the machine learning component that is augmented with context (example, geographic data) and heuristics, then available to the user for interacting with it.
+* **Operational Analytics** – data output from the machine learning component is augmented with context (i.e. geographic data) and heuristics, then is available to the user for interacting with it.
 
-While in a development or test scenario all of the components can be installed on the same server, the recommended configuration in production is to map the components to specific server roles in a Hadoop cluster.
+While all of the components can be installed on the same server in a development or test scenario, the recommended configuration for production is to map the components to specific server roles in a Hadoop cluster.
 
 | Component             | Node/Key Role |
 | ----------------------|:-----------------------------------------------:|
@@ -18,11 +18,11 @@ While in a development or test scenario all of the components can be installed o
 | Machine Learning      | YARN Node Manager (Gateway)                     |
 | Operational Analytics | Node with Cloudera Manager / Hue (Gateway)      |
 
-During the install, each of the three components installs in the /home/<sol-user>/ folder in the appropriate node. This will require the creation of the solution user on each node.
+During the install, each components installs in the /home/"_sol-user_"/ folder in the appropriate node. This will require the creation of the "solution" user on each node.
 
 _**Ingest**_
 
-Six subcomponents install on the edge server:
+Six subcomponents are installed on the edge server:
 
 * nfdump (http://nfdump.sourceforge.net/): a set of utilities for capturing and decoding flow data.
 * tshark: (packet only) a CLI component of wireshark (https://www.wireshark.org/) for decoding packet data
