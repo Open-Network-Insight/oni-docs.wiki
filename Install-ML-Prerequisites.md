@@ -1,4 +1,6 @@
-Building or installing prerequisites should be done in a directory created under the /home/<solution-user>/ directory.  It is recommended to create a temporary folder called “src” so that it can be deleted easily after successful validation.  Building from source should be done on an edge node, **not a DataNode!**
+Building or installing prerequisites should be done in a directory created under the /home/_solution-user_/ directory.  It is recommended to create a temporary folder called “src” so that it can be deleted easily after successful validation.
+
+**Note:** Building from source should be done ONLY on an Edge node, **not on a DataNode!**
 
     mkdir src
     cd src
