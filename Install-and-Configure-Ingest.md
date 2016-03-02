@@ -5,8 +5,8 @@ First copy the solution code (ingest.tar.gz) to the /home/<solution-user> direct
     ...
 
 Two configuration files must be edited:
-* The master configuration (etc/master.json), which controls where and when the ingest component looks for new files
-* The worker configuration (etc/worker.json), which tells ingest workers where to get file data and how to decode.
+* The master configuration (etc/master.json), that controls where and when the ingest component looks for new files
+* The worker configuration (etc/worker.json), that tells ingest workers where to get file data and how to decode.
 
 You only need to edit the configuration sections (flow, dns) for the data sources that the solution will use.
 
