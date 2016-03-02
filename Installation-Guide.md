@@ -1,6 +1,6 @@
 **Purpose and Audience**
 
-The installation section contains the detailed steps to build, install, and configure the solution. The intended audience is the person or persons performing the steps in this section.
+The installation section contains the detailed steps to build, install, and configure the solution. The intended audience is the people responsible for leading the installation.
 
 * Step 0: Initial Configuration
    * [Configure User Accounts](Configure User Accounts)
