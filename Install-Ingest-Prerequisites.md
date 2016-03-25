@@ -21,6 +21,7 @@ Install the prerequisites for the ingest queue (if the version in your yum repos
     tar -zxvf pika-0.10.0b2.tar.gz
     cd pika-0.10.0b2
     sudo python setup.py install
+    cd ..
     wget https://www.rabbitmq.com/releases/erlang/erlang-17.4-1.el6.x86_64.rpm
     sudo rpm -i erlang-17.4-1.el6.x86_64.rpm
     wget --no-check-certificate https://www.rabbitmq.com/releases/rabbitmq-server/v3.5.3/rabbitmq-server-3.5.3-1.noarch.rpm	
