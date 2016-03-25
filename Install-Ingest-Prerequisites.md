@@ -17,7 +17,7 @@ Install the prerequisites for the ingest queue (if the version in your yum repos
     wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py
     sudo -H python get-pip.py
     sudo -H pip install watchdog
-    wget --no-check-certificate \ https://pypi.python.org/packages/source/p/pika/pika-0.10.0b2.tar.gz
+    wget --no-check-certificate https://pypi.python.org/packages/source/p/pika/pika-0.10.0b2.tar.gz
     tar -zxvf pika-0.10.0b2.tar.gz
     cd pika-0.10.0b2
     sudo python setup.py install
