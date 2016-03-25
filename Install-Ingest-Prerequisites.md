@@ -9,7 +9,7 @@ First copy the modified nfdump source code and tshark source code to the /src di
     sudo yum -y groupinstall “Development Tools”
     git clone https://github.com/Open-Network-Insight/oni-nfdump.git
     cd oni-nfdump
-    sudo ./install_nfdump.sh
+    ./install_nfdump.sh
     cd ..
 
 Install the prerequisites for the ingest queue (if the version in your yum repository is the same or later, you may also use yum to install a precompiled binary).
