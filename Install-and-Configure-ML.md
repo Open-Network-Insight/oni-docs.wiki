@@ -3,7 +3,6 @@ On the edge server, copy the oni-ml.tar.gz to the /home/<solution-user>/ directo
     [soluser@edge-server]$ git clone --recursive https://github.com/Open-Network-Insight/oni-ml.git
     cd oni-ml/oni-lda-c/
     make clean
-    make
 
 **Edit machinefile**.This file tells the MPI engine how many workers will be created and on which host.
 
