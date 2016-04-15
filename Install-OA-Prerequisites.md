@@ -15,6 +15,7 @@ Python 2.7 is required for the operational analytics component.
     wget http://python.org/ftp/python/2.7.6/Python-2.7.6.tar.xz
     tar xf Python-2.7.6.tar.xz
     cd Python-2.7.6
+    ./configure
     make
     sudo make altinstall
     cd .. 
