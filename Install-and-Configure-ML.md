@@ -17,7 +17,7 @@ Modify the machine file to contain the exact same nodes that you used for the NO
     Host4:5 
 **1.0.1** You do not need to modify the source code for the number of workers.  The ml_ops.sh script should appear with the correct number of workers (here 20) in the example below:
 
-PROCESS_COUNT = 20.
+    PROCESS_COUNT = 20
 
 Now go to the build step.
 
