@@ -21,7 +21,7 @@ Modify the machine file to contain the exact same nodes that you used for the NO
 
 Now go to the build step.
 
-**Note:** If you are using the same configuration (4 hosts, 5 workers per host), you may skip the next steps and build the algorithm code.  After updating the machine file, you will need to edit the file lda-estimate.c, lines 190-191 to match the number of hosts and the number of workers per host. Using the example above, the values would be look like:
+**1.0** If you are using the same configuration (4 hosts, 5 workers per host), you may skip the next steps and build the algorithm code.  After updating the machine file, you will need to edit the file lda-estimate.c, lines 190-191 to match the number of hosts and the number of workers per host. Using the example above, the values would be look like:
 
     vi lda-estimate.c
     …
