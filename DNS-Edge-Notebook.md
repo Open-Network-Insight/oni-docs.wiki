@@ -26,7 +26,7 @@ This section contains a walkthrough of the Threat Investigation analyst view. Th
       - 3 = Low
 
   * Pressing the 'Score' button will find all exact matches of the selected threat (Client IP or Query) in the dns\_scores.csv file and update them with the selected rating value. This results are temporarily stored in the score\_tmp.csv file and later bulk loaded into the dns\_scores.csv file.<br> 
-  * Selecting values from both the 'Client IP' and 'Query' lists to score them together, will score each threat individually with the same rating value, but never as a Client_IP-Query pair.
+  * Selecting values from both the 'Client IP' and 'Query' lists to score them together, will score each threat individually with the same rating value, but never as a Client\_IP-Query pair.
 
 5. Quick scoring
   * You can score a large set of similar or coincident queries by entering a keyword in the 'Quick Scoring' text field and then select a severity value from the radiobutton list.<br>
@@ -34,20 +34,16 @@ This section contains a walkthrough of the Threat Investigation analyst view. Th
 
 **Note** Entering a value on the Quick Scoring text field, will ignore any selection made on the lists.
 
-Pressing the 'Score' button will find all queries in the dns\_scores.csv that match the keyword entered from the Quick Scoring text field and all of them will be updated with the same severity value. This results are temporarily stored in the *score\_tmp.csv* file and later loaded into the *dns\_scores.csv* file.<br> 
+Pressing the 'Score' button will find all queries in the dns\_scores.csv file that match the keyword entered on the Quick Scoring text field, and set them all with the same severity value.<br>
 
 
 5. Save scored values
-Clicking the 'Save' button, will update the data inside the other panels in Suspicious Connects to hide all queries that were was categorized as High risk connections.
-   
+Clicking the 'Save' button, will update all the panels in Suspicious Connects to remove all queries that were was categorized as 1 (High risk) connections.
+A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The path, node and user name will be obtained from the configuration file, so please make sure to set them correctly.
 
-**Notes**: 
-- All the analysis is performed over one specific day of data.
-- The notebook will get the current date from the current url path.   
+**Note:** For this process to work correctly, it's important to create an ssh key to enable secure communication between nodes, in this case, the ML node and the node where the UI will run. To learn more on how to create and copy the ssh key, please refer to the ["Configure User Accounts"](https://github.com/Open-Network-Insight/open-network-insight/wiki/Configure%20User%20Accounts "Configure User Accounts") section.
 
 #####Input files
-dns_scores.csv
-
-#####Output files
-score_tmp.csv (Temporary file)
-dns_scores.csv (Updated file)
+* dns\_scores.csv
+* dns\_scores\_bu.csv
+ 
