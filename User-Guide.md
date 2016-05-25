@@ -5,6 +5,8 @@ This section contains a walkthrough of the Suspicious Connects analyst view.  Th
 * [Suspicious Connects – Analyst View](Suspicious Connects)
 * [Threat Investigation – Analyst View](Threat Investigation)
 * [Ingest Summary – Analyst View](Ingest Summary)
+* [DNS - Suspicious Connects - Analyst View](https://github.com/Open-Network-Insight/oni-docs/wiki/DNS-Suspicious-Connects)
+* [DNS - Threat Investigation - Analyst View](https://github.com/Open-Network-Insight/oni-docs/wiki/DNS-Threat-Investigation)
 
 
 
