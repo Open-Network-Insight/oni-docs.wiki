@@ -3,21 +3,21 @@ This section contains a walkthrough of the Threat Investigation analyst view. Th
 
 1. Log in to the analyst view for DNS Suspicious Connects. Select the date that you want to review. Your view should now look like this:
     
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sc1.png)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sc1.jpg)   
 
   **Note:** The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to DNS Suspicious Connects Analyst View walkthrough
  
 2. Select the option DNS Suspicious Connects from Open Network Insight Menu
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti1.png) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti1.PNG) 
 
 3. Select the option Threat Investigation from Open Network Insight Menu
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti2.png) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti2.PNG) 
 
 3. New web page will be opened with Threat Investigation Jupyter Interface.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti3.png)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti3.JPG)   
 
 4. Initialize and load Jupyter notebook. The fastest way is to select Run All from the Cell menu. 
 
@@ -32,7 +32,7 @@ This section contains a walkthrough of the Threat Investigation analyst view. Th
 
 If the expanded search is performed on a DNS, the table will be populated with all of the IP's that queried that same DNS, and how many ocurrences happened during the day.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti5.jpg)
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti5.JPG)
 
 If the expanded search is performed on an IP, the table will be populated with all of the different DNS's that were queried by that same IP during that day, and how many ocurrences happened.
 
@@ -44,7 +44,7 @@ If the expanded search is performed on an IP, the table will be populated with a
 
   * In the 'Threat summary' form, the data analyst can enter and save additional comments for the selected threat.
   
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti7.png)
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti7.jpg)
  
   * This action will generate the CSV files to populate the story board:
     - threats.csv . To populate the Executive Threat Briefing<br>
