@@ -10,7 +10,7 @@ Validate that nfdump is properly installed.
 
 Validate that tshark is properly installed.
 
-    $ tshark –V
+    $ shark –v
 
 Start the ingest framework, and validate that is running.
 
@@ -18,4 +18,3 @@ Start the ingest framework, and validate that is running.
     $ ./start_ingest.sh flow 3 
     $ screen –ls
     $ screen –x OniIngest_”ingest type”_”%H_%M_%S”
-
