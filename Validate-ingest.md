@@ -10,7 +10,7 @@ Validate that nfdump is properly installed.
 
 Validate that tshark is properly installed.
 
-    $ shark –v
+    $ tshark –v
 
 Start the ingest framework, and validate that is running.
 
