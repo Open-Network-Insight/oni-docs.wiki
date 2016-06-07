@@ -27,3 +27,5 @@ To list all screen sessions:
 Attach to the desired screen session by specifying the name after the -x parameter,
 or by only specifying `screen -x` if no other screen sessions are active
     `$ screen –x OniIngest_”ingest type”_”%H_%M_%S”`
+to detach from screen use ctl+a then d
+or to close the screen sessions use ctrl+c from each screen panel
