@@ -42,10 +42,11 @@
 
 5. Click on the Assign button to Rate the connection.
 
-**Note:** If you click on the Update button the connections that you already rate will disappear on the suspicious connects page.  Please use the Reload button on the suspicious connects page after using Update button.
+Clicking the 'Assign' button, will update all the panels in Suspicious Connects to remove all connections that were was categorized as 1 (High risk) connections. 
+A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The path, node and user name will be obtained from the configuration file, so please make sure to set them correctly.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc10.png)
-
+**Note:** For this process to work correctly, it's important to create an ssh key to enable secure communication between nodes, in this case, the ML node and the node where the UI will run. To learn more on how to create and copy the ssh key, please refer to the ["Configure User Accounts"](https://github.com/Open-Network-Insight/open-network-insight/wiki/Configure%20User%20Accounts "Configure User Accounts") section.
+ 
 
 
 
