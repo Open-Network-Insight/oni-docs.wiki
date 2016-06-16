@@ -11,6 +11,4 @@ where <dns/flow> selects which data source to analyze and those events scored wi
 
 eg.
 
-    [soluser@node-04]$ ./ml_ops.sh 20150329 dns 1e-10 for anomalous scores>
-
-
+    [soluser@node-04]$ ./ml_ops.sh 20150329 dns 1e-10 
