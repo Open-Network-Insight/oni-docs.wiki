@@ -5,7 +5,9 @@ Building or installing prerequisites should be done in a directory created under
     mkdir src
     cd src
 
-A development version of MPI will be required on the machine where you build the source code; only a runtime engine is required on the nodes in the ML pipeline.  The solution has been tested on MPICH 3.1.4 [mpi](http://www.mpich.org) and the Intel MPI Library 5.1 [intel-mpi](https://software.intel.com/en-us/intel-mpi-library).  Please refer to the specific release documentation for full installation steps.
+A development version of MPI will be required on the machine where you build the source code. Each node on the NODES list of a ML pipeline workers requires an MPI runtime engine.
+
+The solution has been tested on MPICH 3.1.4 [mpi](http://www.mpich.org) and the Intel MPI Library 5.1 [intel-mpi](https://software.intel.com/en-us/intel-mpi-library).  Please refer to the specific release documentation for full installation steps.
 
 **Install MPICH 3.1.4**
 
