@@ -10,5 +10,12 @@ This section contains a walkthrough of the Suspicious Connects analyst view.  Th
 * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Story Board](DNS Story Board)      
+    * [Story Board](DNS Story Board)
+* Proxy
+     * Suspicious Proxy - Analyst View
+     * Threat Investigation - Analyst View
+     * Story Board
+
+
+ 
 
