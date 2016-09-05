@@ -1,19 +1,13 @@
 ### Purpose and Audience
 
-This section contains a walkthrough of the Ingest Summary analyst view. The intended.
+This section contains a walkthrough of the Ingest Summary analyst view.
 
-1. Log in to the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review. Your view should now look like this:
-    
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.png)   
-
-2. Select the option Netflow Ingest from Open Network Insight Menu. 
+1. Load the Ingest Summary page by going to [http://"_server-ip_":8889/files/index_ingest.html](http://"<server-ip>:8889/files/index_ingest.html) or using the drop down menu.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/is1.png)
 
-3. Ingest Summary presents the Flows ingestion timeline, showing the Total Flows in range for a particular period of time.
-  **Note:** Analyst can zoom in/out on the graph. As well,  move across the graph by dragging to left or right. 
+2. Select a start date, end date and click the reload button to load ingest data. Ingest summary will default to last 7 seven days. Your view should now look like this:
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/is2.png)
 
-
-
+3. Ingest Summary presents the Flows ingestion timeline, showing the total flows for a particular period of time. An analyst can zoom in/out on the graph. As well,  move across the graph by dragging to left or right. 

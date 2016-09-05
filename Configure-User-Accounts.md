@@ -3,6 +3,8 @@ Before start the installation, identify the nodes that will participate in the s
 ### _Configure User Accounts_
 For each identified node, create the solution user. This will also create the /home/_solution-user_ directory.  Set the same password for each account.
 
+**Solution user needs to have sudo privileges.**
+
     sudo adduser <solution-user>
     passwd <solution-user>      
 

@@ -27,6 +27,12 @@
      * [Install OA solution](Install OA Solution)
      * [Validate](Validate OA)
 * [User Guide](User Guide)
-  * [Suspicious Connects – Analyst View](Suspicious Connects)
-  * [Threat Investigation – Analyst View](Threat Investigation)
-  * [Ingest Summary – Analyst View](Ingest Summary)
+  * Flows
+    * [Suspicious Connects – Analyst View](Suspicious Connects)
+    * [Threat Investigation – Analyst View](Threat Investigation)
+    * [Story Board](Story Board)
+    * [Ingest Summary – Analyst View](Ingest Summary)
+  * DNS
+    * [Suspicious DNS – Analyst View](Suspicious DNS)
+    * [Threat Investigation – Analyst View](DNS Threat Investigation)
+    * [Story Board](DNS Story Board)      

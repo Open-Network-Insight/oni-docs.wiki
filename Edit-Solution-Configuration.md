@@ -40,9 +40,9 @@ Below is what the default configuration file looks like:
     SPK_EXEC_MEM='2048m'
 
 The following variables are needed throughout the ML pipeline:	
-* **NODES** – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …).
+* **NODES** – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …). The first node is the same node as the MLNODE.
 * **UINODE** – the node that runs the Operational Analytics will run (aka, user interface node).
-* **MLNODE**- the node that runs the ML pipeline, controlling the other nodes.
+* **MLNODE**- the node that runs the ML pipeline, controlling the other nodes. The MLNODE must be the first node in the list NODES.
 * **GWNODE** – the node that runs the ingest process.
 * **DBNAME** – the name of the database used by the solution
 * **HUSER** – HDFS user path that will be the base path for the solution; this is usually the same user that you created to run the solution

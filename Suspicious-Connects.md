@@ -1,8 +1,45 @@
-1. Log in to the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review. Your view should now look like this:
+### Purpose and Audience
+This section contains a walkthrough of the Suspicious connects analyst view. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
+
+1. Open the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.png)   
 
-2. By clicking on a suspicious connect in the top left section, you will cause the corresponding edge to highlight in the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.  Your view should look similar to the one below.
+2. "Suspicious connects" frame:
+  
+  On the upper left of the image, this frame shows the top 250 suspicious connects from the Machine Learning (ML) output.
+
+  1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
+  2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
+  3. By clicking on a suspicious connect, you will highlight current row as well as a node from the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.
+
+3. "Network View" frame:
+  
+  A graphic representation of the "Suspicious connects"frame is shown on the upper right from the image.
+
+  1. As soon as you move your mouse over a node, a dialog shows up with extra information.
+  2. A primary mouse click will bring a chords diagram into the detail view (lower right).
+  3. A secondary mouse click uses the node information to filter suspicious data.
+
+4. "Detail View" frame:
+  
+  When looking at the lower right of the images you can look at a frame showing extra information for the selected connection.
+
+  Detail View frame has two modes:
+  - Log extract.
+  - Chord diagram:
+    1. Move your mouse over an IP to get useful information.
+    2. Drag the chords graph to change the orientation.
+
+5. "Notebook" frame.  
+  Initialize and load Jupyter notebook by selecting "Run All" from the Cell menu of the Jupyter notebook.  
+ 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_edge1.PNG) 
+
+  After running all the cells in the notebook, two list with all the Client IP's and Queries detected as suspicious by ML will be displayed, along with a radio button list to assign a custom level of severity to any threat.   
+
+    
+6. By clicking on a suspicious connect in the top left section, you will cause the corresponding edge to highlight in the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.  
 
 3. To make the best use of the analyst’s time, the recommended first step is to do the auto-scoring steps, followed by examining the output of attack heuristics.  
 
@@ -10,13 +47,10 @@
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc2.png)
 
-  * Scroll down to the cell that contains the code set_rules.  In the output window below, you will see a list of connections that were auto-scored based on general rules (example: inbound connections on low ports, with small packet sizes, are scored as a 2).  Review these briefly to make sure they are good choices for auto-scoring.
+  * On the the cell that contains the code `set_rules`, a function will be executed auto-scoring connections based on general rules (example: inbound connections on low ports, with small packet sizes, are scored as a 2).  
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc3.png)
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc4.png)
-
-  * If you want to hide the output of this step, click inside the cell shown above.  Click ESC to enter edit mode and type O to toggle the output 
-  * Scroll down to the cell that contains the code attack_heuristics().  In the output window below it, you will see a list of IP addresses with corresponding suspicious connections. These are patterns that the operational analytics have prioritized for review.  Use the following step to review these patterns, particularly the path of “IP filtered review”. 
+  * If you want to hide the output of this step, click inside the cell shown above. Click ESC to enter edit mode and type O to toggle the output 
+  * Scroll down to the cell that contains the code attack\_heuristics().  In the output window below it, you will see a list of IP addresses with corresponding suspicious connections. These are patterns that the operational analytics have prioritized for review.  Use the following step to review these patterns, particularly the path of 'IP filtered review'. 
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc5.png)
 
@@ -30,23 +64,35 @@
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc7.png)
 
-    * Multiple connections associated with the same pattern can be scored by typing (pasting) the IP address into the top right box above the risk scoring buttons.
+    * Multiple connections associated with the same pattern can be scored by typing (pasting) the IP address into the top right box above the risk scoring buttons. The system will search for all connections where that IP appears either as 'Source' or 'Destination'.
+	
+	**Note** Entering a value on the Quick Scoring text field, will ignore any selection made on the lists.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc8.png)
 
-    * Click on the Assign button to Rate the connection.
-
-4. In this way, the analyst can continue to score remaining connections.  In order to assign a risk, select the specific connection using a combination of all the combo boxes, select the correct risk rating (1=true risk, 2 = potential risk, 3 = accepted risk).  If the analyst wishes to score all connections with the same attribute (i.e., src port 80), then select only the combo boxes that are relevant and leave the rest at the empty slot at the top. 
+7. In this way, the analyst can continue to score remaining connections.  In order to assign a risk to a specific connection, select it using a combination of all the combo boxes, select the correct risk rating (1=true risk, 2 = potential risk, 3 = accepted risk) and click "Assign". Note that selecting a value from each list will narrow down the coincidences, so if the analyst wishes to score all connections with one same relevant attribute (i.e., src port 80), then select only the combo boxes that are relevant and leave the rest at the first slot at the top.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc9.png)
 
-5. Click on the Assign button to Rate the connection.
+8. Click on the Assign button to Rate the connection.  
+This action will find all coincidences exactly matching of the selected connections and update their score to the rating selected in the radio button list.
 
-Clicking the 'Assign' button, will update all the panels in Suspicious Connects to remove all connections that were was categorized as 1 (High risk) connections. 
-A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The path, node and user name will be obtained from the configuration file, so please make sure to set them correctly.
+9. Click on the Update button.  
+  Once you click on the Update button, the rest of the frames in the page will be refreshed and the connections that you already rate will disappear on the suspicious connects page, including from the lists in the notebook. 
+  This will also reorder the _flow\_scores.csv_ file to move all scored connections to the end of the file and sort the rest by severity value. 
+  A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
+  - LPATH  
+  - MLNODE  
+  - LUSER  
 
-**Note:** For this process to work correctly, it's important to create an ssh key to enable secure communication between nodes, in this case, the ML node and the node where the UI will run. To learn more on how to create and copy the ssh key, please refer to the ["Configure User Accounts"](https://github.com/Open-Network-Insight/open-network-insight/wiki/Configure%20User%20Accounts "Configure User Accounts") section.
- 
+**Note:** For this process to work correctly, it's important to create an ssh key to enable secure communication between nodes, in this case, the ML node and the node where the UI will run. To learn more on how to create and copy the ssh key, please refer to the ["Configure User Accounts"](https://github.com/Open-Network-Insight/open-network-insight/wiki/Configure%20User%20Accounts "Configure User Accounts") section.  
+
+**Input files**
+```
+flow_scores.csv  
+flow_scores_bu.csv
+```
+
 
 
 
