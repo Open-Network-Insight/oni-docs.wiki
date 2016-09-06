@@ -1,4 +1,4 @@
-### Purpose and Audience
+## Purpose and Audience
 This section contains a walk-through of the Suspicious Connects Web Page. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
 
 Open the analyst view for Suspicious Connects Web Page: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
@@ -11,12 +11,12 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 * Notebook
 * Details
 
-The Suspicious frame:
+### The Suspicious frame:
   
   Located in the top left corner of the Suspicious Connects Web Page.
   This frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
   These are the columns depicted in this table:
-  * Rank - ordered rank based on ML output
+  * Rank - ML output rank
   * Time - Time received field for Netflow record
   * Source IP - Netflow Record Source IP Address
   * Destination IP - Netflow Record Destination IP Address
