@@ -1,14 +1,23 @@
 ### Purpose and Audience
 This section contains a walk-through of the Suspicious Connects Web Page. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
 
-1. Open the analyst view for Suspicious Connects Web Page: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
+Open the analyst view for Suspicious Connects Web Page: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1sc1.jpg)   
 
-2. "Suspicious connects" frame:
+Suspicious Connects Web Page contains 4 frames with different functions and information:
+* Suspicious
+* Network View
+* Notebook
+* Details
+
+The Suspicious frame:
   
+  Located in the top left corner of the Suspicious Connects Web Page.
+  This frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
   On the upper left of the image, this frame shows the top 250 suspicious connects from the Machine Learning (ML) output.
 
+-------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
   3. By clicking on a suspicious connect, you will highlight current row as well as a node from the network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious connect.
