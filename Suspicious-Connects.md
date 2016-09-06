@@ -15,7 +15,16 @@ The Suspicious frame:
   
   Located in the top left corner of the Suspicious Connects Web Page.
   This frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
-  On the upper left of the image, this frame shows the top 250 suspicious connects from the Machine Learning (ML) output.
+  These are the columns depicted in this table:
+  * Rank - ordered rank based on ML output
+  * Time - Time received field for Netflow record
+  * Source IP - Netflow Record Source IP Address
+  * Destination IP - Netflow Record Destination IP Address
+  * Source Port - Netflow Record TCP/UDP Source Port Number
+  * Destination Port - Netflow Record TCP/UDP Destination Port Number
+  * Protocol - Text format for Protocol contained within Netflow Record (Ex. TCP/UDP)
+  * Input Packets - Reported Input Packets for the Netflow Record
+  * Input Bytes - Reported Input Bytes for the Netflow Record
 
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
