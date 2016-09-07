@@ -49,7 +49,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
   Located at the top right corner of the Suspicious Connects Web Page. It is a graphical representation of the Suspicious records relationships. If context has been added, Internal IP Addresses will be presented as diamonds and External IP Addresses as circles.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc6.jpg)
+   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc6.jpg)
 
 #### Additional functionality in Network View frame
 
@@ -57,10 +57,13 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc7.jpg)
 
+  2. A primary mouse click over one of the nodes will bring a chords diagram into the Details frame. The chord diagram is a graphical representation in between the selected node with other nodes within Suspicious Connects records, providing Avg Bytes From & To
 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc8.jpg)
 
+  3. A secondary mouse click uses the node information in order to apply an IP filter to the Suspicious Web Page.
 
-
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc9.jpg)
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
