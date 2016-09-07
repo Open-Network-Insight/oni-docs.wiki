@@ -26,6 +26,15 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
   * Input Packets - Reported Input Packets for the Netflow Record
   * Input Bytes - Reported Input Bytes for the Netflow Record
 
+#### Additional functionality in Suspicious frame
+
+  1. By selecting an specific row within the Suspicious frame, the connection in the Network View will be highlighted
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc2.jpg)
+
+  2. In addition, by performing this row selection the Details Frame presents all the Netflow records in between Source & Destination IP Addresses that happened in the same minute as the Suspicious Record
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc3.jpg)
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
