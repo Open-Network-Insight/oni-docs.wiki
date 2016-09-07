@@ -64,6 +64,9 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
   3. A secondary mouse click uses the node information in order to apply an IP filter to the Suspicious Web Page.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc9.jpg)
+
+
+### The Notebook frame
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
