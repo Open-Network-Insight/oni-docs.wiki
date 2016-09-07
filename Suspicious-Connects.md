@@ -11,7 +11,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 * Notebook
 * Details
 
-### The Suspicious frame:
+### The Suspicious frame
   
   Located in the top left corner of the Suspicious Connects Web Page.
   This frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
@@ -43,6 +43,20 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
   4. An additional icon next to the IP addresses within the Suspicious frame is the globe icon. This icon denotes Geo-localization information context added as part of the Operational Analytics component. By rolling over you can see the additional information
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc5.jpg)
+
+
+### The Network View frame
+
+  Located at the top right corner of the Suspicious Connects Web Page. It is a graphical representation of the Suspicious records relationships. If context has been added, Internal IP Addresses will be presented as diamonds and External IP Addresses as circles.
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc6.jpg)
+
+#### Additional functionality in Network View frame
+
+  1. As soon as you move your mouse over a node, a dialog shows IP address information of that particular node
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc7.jpg)
+
 
 
 
