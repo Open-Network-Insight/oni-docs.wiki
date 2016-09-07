@@ -22,16 +22,16 @@ Modify the machine file to contain the exact same nodes that you used for the NO
     PROCESS_COUNT - the total number of processes across all MPI nodes
     MPI_PREP_CMD - Optional sourcing of variable or similar environment wrangling to invoke MPI. Can be empty.
 
-** The build step **
+**The build step**
 
 Build the oni-ml jar for Spark.
 
-    cd oni-ml
+    [soluser@edge-server]$ cd oni-ml
     [soluser@edge-server]$ sbt assembly
 
 Build the oni-lda-c code.
 
-    cd oni-lda-c/
+    [soluser@edge-server]$ cd oni-lda-c/
     [soluser@edge-server]$ make
 
 Copy the entire oni-ml folder to the primary ML node, the node that will launch the mpiexec command and do the local processing.  For simplicity, this is often the lowest-numbered node in this role.  Log in to the primary ML node.
