@@ -39,6 +39,7 @@ Below is what the default configuration file looks like:
     SPK_EXEC='400'
     SPK_EXEC_MEM='2048m'
 
+
 The following variables are needed throughout the ML pipeline:	
 * **NODES** – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …). The first node is the same node as the MLNODE.
 * **UINODE** – the node that runs the Operational Analytics will run (aka, user interface node).
