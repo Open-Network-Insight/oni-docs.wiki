@@ -32,9 +32,21 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc2.jpg)
 
-  2. In addition, by performing this row selection the Details Frame presents all the Netflow records in between Source & Destination IP Addresses that happened in the same minute as the Suspicious Record
+  2. In addition, by performing this row selection the Details Frame presents all the Netflow records in between Source & Destination IP Addresses that happened in the same minute as the Suspicious Record selected
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc3.jpg)
+
+  3. Next to a Source/Destination IP Addresses, a shield icon might be present. This icon denotes any reputation services value context added as part of the Operational Analytics component. By rolling over you can see the IP Address Reputation result
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc4.jpg)
+
+  4. An additional icon next to the IP addresses within the Suspicious frame is the globe icon. This icon denotes Geo-localization information context added as part of the Operational Analytics component. By rolling over you can see the additional information
+
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc5.jpg)
+
+
+
+
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
