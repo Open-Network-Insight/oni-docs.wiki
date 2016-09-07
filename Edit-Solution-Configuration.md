@@ -39,6 +39,16 @@ Below is what the default configuration file looks like:
     SPK_EXEC='400'
     SPK_EXEC_MEM='2048m'
 
+    # MPI configuration
+
+    # command to run MPI
+    MPI_CMD='mpiexec'
+
+    # command to prepare system for MPI, eg. load environment variables
+    MPI_PREP_CMD=''
+
+    # number of processes to run in MPI
+    PROCESS_COUNT=20
 
 The following variables are needed throughout the ML pipeline:	
 * **NODES** – a space delimited list of the Data Nodes that will run the C/MPI part of the pipeline.  Be very careful to keep  * the variable in the format (‘host1’ ‘host2’ ‘host3’ …). The first node is the same node as the MLNODE.
@@ -63,6 +73,9 @@ The following variables are needed throughout the ML pipeline:
 * **LIPATH** –
 * **SPK_EXEC** – number of spark executors
 * **SPK_EXEC_MEM** – size (in MB) of spark executor
+* **MPI_CMD** - command to execute MPI
+* **MPI_PREP_CMMD** - optional command to prepare for MPI execution, such as sourcing variables. Can be empty.
+* **PROCESS_COUNT** - total number of processes across all workers to be used in MPI execution
 
 
 
