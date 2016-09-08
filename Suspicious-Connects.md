@@ -57,7 +57,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc7.jpg)
 
-  2. A primary mouse click over one of the nodes will bring a chords diagram into the Details frame. The chord diagram is a graphical representation in between the selected node with other nodes within Suspicious Connects records, providing Avg Bytes From & To
+  2. A primary mouse click over one of the nodes will bring a chords diagram into the Details frame. The chord diagram is a graphical representation in between the selected node with other nodes within Suspicious Connects records, providing Avg Bytes From & To. You can move your mouse over an IP to get additional information. In addition, drag the chords graph to change its orientation.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc8.jpg)
 
@@ -67,6 +67,29 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
 
 ### The Notebook frame
+This frame contains an initialized Jupyter Notebook. The main function is to allow the Analyst to score IP Addresses and Ports with different values. 
+In order to assign a risk to a specific connection, select it using a combination of all the combo boxes, select the correct risk rating (1=High risk, 2 = Medium/Potential risk, 3 = Low/Accepted risk) and click Score button. Selecting a value from each list will narrow down the coincidences, therefore if the analyst wishes to score all connections with one same relevant attribute (i.e. src port 80), then select only the combo boxes that are relevant and leave the rest at the first row at the top. 
+
+##### The Score button
+This action will find all coincidences exactly matching of the selected connections and update their score to the rating selected in the radio button list.
+
+9. Click on the Update button.  
+  Once you click on the Update button, the rest of the frames in the page will be refreshed and the connections that you already rate will disappear on the suspicious connects page, including from the lists in the notebook. 
+  This will also reorder the _flow\_scores.csv_ file to move all scored connections to the end of the file and sort the rest by severity value. 
+  A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
+  - LPATH  
+  - MLNODE  
+  - LUSER  
+
+**Note:** For this process to work correctly, it's important to create an ssh key to enable secure communication between nodes, in this case, the ML node and the node where the UI will run. To learn more on how to create and copy the ssh key, please refer to the ["Configure User Accounts"](https://github.com/Open-Network-Insight/open-network-insight/wiki/Configure%20User%20Accounts "Configure User Accounts") section.  
+
+**Input files**
+```
+flow_scores.csv  
+flow_scores_bu.csv
+```
+
+
 -------------
   1. By moving the mouse over a suspicious connect, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
   2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation and geo localization.
