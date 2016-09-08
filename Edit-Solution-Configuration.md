@@ -66,7 +66,9 @@ The following variables are needed throughout the ML pipeline:
 * **HUSER** – HDFS user path that will be the base path for the solution; this is usually the same user that you created to run the solution
 * **DSOURCES** – data sources enabled in this installation
 * **DFOLDERS** – built-in paths for the directory structure in HDFS
-* **DPATH** – the path to the flow records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
+* **FLOW_PATH** – the path to the flow records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
+* **DNS_PATH** – the path to the DNS records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
+* **PROXY_PATH** – the path to the proxy records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
 * **HPATH** –
 * **KRB_AUTH** – (default: false) turn Kerberos authentication features on/off
 * **KINITPATH** -
