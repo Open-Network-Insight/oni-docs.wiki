@@ -14,9 +14,9 @@ The analyst must score the suspicious connections before moving into Threat Inve
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_ti01.jpg) 
 
-3. New web page will be opened with the **Threat Investigation** Jupyter Interface.
+3. **Threat Investigation** Web Page will be opened.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/ti2.png)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_ti02.jpg)   
 
 4. Initialize and load Jupyter notebook.  
   Select "Run All" from the Cell menu of the Jupyter notebook.  
