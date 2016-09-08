@@ -1,12 +1,12 @@
 ### Purpose and Audience
-This section contains a walkthrough of Threat Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.  
+This section contains a walk-through of Threat Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.  
 Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.
 Users will select a day to investigate, starting at the Suspicious Connects section to later get to the detailed analysis performed with a Threat Investigation Jupyter notebook.  
 
 ###Walkthrough
 1. Access the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"server-ip:8889/files/index_sconnects.html). Select the date that you want to review. Your screen should now look like this:
     
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sc1.jpg)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1sc1.jpg)   
 
   **Note:** The analyst must score the suspicious connections before moving into Threat Investigation View, please refer to [Suspicious Connects Analyst View](https://github.com/Open-Network-Insight/open-network-insight/wiki/Suspicious%20Connects) walkthrough
 
