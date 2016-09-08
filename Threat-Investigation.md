@@ -12,7 +12,7 @@ Users will select a day to investigate, starting at the Suspicious Connects sect
 
 2. Select **Flows > Threat Investigation** from Open Network Insight Menu.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/ti1.jpg) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_ti01.jpg) 
 
 3. New web page will be opened with the **Threat Investigation** Jupyter Interface.
 
