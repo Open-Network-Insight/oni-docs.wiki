@@ -89,7 +89,7 @@ For this process to work correctly, it's important to create an ssh key to enabl
 
 This box allows the Analyst to enter an IP Address and scored using the "Score" and "Save" buttons using the same process depicted above
 
-** Suspicious Connects Web Page Input files**
+### Suspicious Connects Web Page Input files
 ```
 flow_scores.csv  
 flow_scores_bu.csv
