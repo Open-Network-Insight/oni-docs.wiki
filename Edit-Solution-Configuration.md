@@ -14,14 +14,19 @@ Below is what the default configuration file looks like:
     UINODE='node03'
     MLNODE='node04'
     GWNODE='node16'
+    DBNAME='duxbury'
 
-    #HDFS - base user and data source config
+    #hdfs - base user and data source config
     HUSER='/user/duxbury'
-    DSOURCES=('flow' 'dns')
+    DSOURCES='flow'
     DFOLDERS=('binary' 'csv' 'hive' 'stage')
-    DPATH=${HUSER}/${DSOURCE}/${DFOLDER}/y=${YR}/m=${MH}/d=${DY}
-    HPATH=${HUSER}/${DSOURCE}/${DFOLDER}/lda'${FDATE}
-    DBNAME=’duxbury’
+    DNS_PATH=${HUSER}/${DSOURCE}/hive/y=${YR}/m=${MH}/d=${DY}/
+    PROXY_PATH=${HUSER}/${DSOURCE}/hive/y=${YR}/m=${MH}/d=${DY}/
+    FLOW_PATH=${HUSER}/${DSOURCE}/hive/y=${YR}/m=${MH}/d=${DY}/
+    HPATH=${HUSER}/${DSOURCE}/scored_results/${FDATE}
+
+    #impala config
+    IMPALA_DEM='node04'
 
     KRB_AUTH=false
     KINITPATH=
@@ -29,15 +34,17 @@ Below is what the default configuration file looks like:
     KEYTABPATH=
     KRB_USER=
 
-    #LOCAL FS base user and data source config
+    #local fs base user and data source config
     LUSER='/home/duxbury'
-    LPATH=${LUSER}/ml/${FDATE}
+    LPATH=${LUSER}/ml/${DSOURCE}/${FDATE}
     RPATH=${LUSER}/ipython/user/${FDATE}
-    LDAPATH=${LUSER}/ml/lda-c-parallel
+    LDAPATH=${LUSER}/ml/oni-lda-c
     LIPATH=${LUSER}/ingest
 
     SPK_EXEC='400'
     SPK_EXEC_MEM='2048m'
+    TOL='1e-6'
+
 
     # MPI configuration
 
