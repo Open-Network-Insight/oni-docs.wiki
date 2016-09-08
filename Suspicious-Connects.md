@@ -70,6 +70,8 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 This frame contains an initialized Jupyter Notebook. The main function is to allow the Analyst to score IP Addresses and Ports with different values. 
 In order to assign a risk to a specific connection, select it using a combination of all the combo boxes, select the correct risk rating (1=High risk, 2 = Medium/Potential risk, 3 = Low/Accepted risk) and click Score button. Selecting a value from each list will narrow down the coincidences, therefore if the analyst wishes to score all connections with one same relevant attribute (i.e. src port 80), then select only the combo boxes that are relevant and leave the rest at the first row at the top. 
 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc10.jpg)
+
 ##### The Score button
 When the Analyst click on the Score button, the action will find all coincidences exactly matching the selected values and update their score to the rating selected in the radio button list.
 
