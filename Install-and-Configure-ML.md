@@ -1,10 +1,10 @@
-On the edge server, recursively clone the oni-ml repository.  
+**On the edge server, recursively clone the oni-ml repository.**
 
     [soluser@edge-server]$ git clone --recursive https://github.com/Open-Network-Insight/oni-ml.git
     cd oni-ml/oni-lda-c/
     make clean
 
-**Edit machinefile**.This file tells the MPI engine how many workers will be created and on which host.
+**Edit machinefile**.  This file tells the MPI engine how many workers will be created and on which host.
 
     [soluser@edge-server]$ vim /oni-lda-c/machinefile
 
