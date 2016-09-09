@@ -46,7 +46,7 @@ The system will create three dictionaries, each containing:
 If an `iploc.csv` file is available, each dictionary will be updated with the geolocation data for each IP.  
 If a `network_context_1.txt` file is available, a description for each identified node will also be added to each dictionary.
 
-The Inbound connections dictionary then will be separated into two smaller dictionaries, each containing
+The connections dictionary will be separated into two smaller dictionaries, each containing
   - Top 'n' IP's per number of connections.
   - Top 'n' IP's per bytes transferred.  
 The amount of results stored in the dictionaries (n) can be set by updating the value of the _top_results_ variable.  
@@ -75,9 +75,9 @@ details_inbound(anchor_ip,top_inbound_b)
 
 `generate_dendro()` - This function creates a file linking all different IP's that have connected to the IP under investigation, this will be displayed in the Story Board under the Incident Progression panel as a dendrogram.  
   If no network context file is included, the dendrogram will only be 1 level deep, but if a network context file is included, additional levels will be added to the dendrogram to break down the threat activity.  
-  **Output:** `dendro-<ip>.json`
+**Output:** `dendro-<ip>.json`
 
-`details_inbound()` - This function executes a query to the _flow_ table, to find additional details on the IP under investigation and its inbound connections grouping them by time; so the result will be a graph showing the amount of connections happening in a customizable timeframe.
+`details_inbound()` - This function executes a query to the _flow_ table, to find additional details on the IP under investigation and its connections grouping them by time; so the result will be a graph showing the amount of connections happening in a customizable timeframe.  
 **Output:** `sbdet-<ip>.tsv`
 
 `add_threat()` - This function updates/creates the `threats.csv` file, appending a new line for every threat analyzed. This file will serve as an index for the Story Board and is displayed in the 'Executive Threat Briefing' panel.  
@@ -91,19 +91,19 @@ Once you have saved comments on any suspicious IP, you can continue to the [Stor
 
 **Input files**  
 ```
-ipython/user/<date>/flow_scores.csv  
-ipython/iploc/iploc.csv (example)  
-ipython/iploc/network_context_1.txt (example)  
+flow_scores.csv  
+iploc.csv
+network_context_1.txt  
 ```
 
 **Output files**   
 ```
-ipython/user/<date>/threats.csv  
-ipython/user/<date>/threat_<ip>.csv  
-ipython/user/<date>/sbdet-<ip>.tsv  
-ipython/user/<date>/globe_<ip>.json  
-ipython/user/<date>/stats-<ip>.json  
-ipython/user/<date>/dendro-<ip>.json  
+/oni-oa/data/flow/<date>/threats.csv  
+/oni-oa/data/flow/<date>/threat_<ip>.csv  
+/oni-oa/data/flow/<date>/sbdet-<ip>.tsv  
+/oni-oa/data/flow/<date>/globe_<ip>.json  
+/oni-oa/data/flow/<date>/stats-<ip>.json  
+/oni-oa/data/flow/<date>/dendro-<ip>.json  
 ```
 
 **HDFS tables consumed**
