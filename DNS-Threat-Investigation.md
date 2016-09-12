@@ -11,7 +11,7 @@ Users will select a day to investigate, starting at the Suspicious Connects sect
 The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to [DNS Suspicious Connects Analyst View ](https://github.com/Open-Network-Insight/oni-docs/wiki/Suspicious%20DNS) walk-through.  
   
 2. Select **DNS > Threat Investigation** from Open Network Insight Menu.  
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti1.jpg) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_ti01.jpg) 
   
   A page with the Jupyter Interface will be displayed, and this is where you'll be performing all the analysis.   
 
