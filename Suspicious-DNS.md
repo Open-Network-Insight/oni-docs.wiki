@@ -1,34 +1,35 @@
 ### Purpose and Audience
-This section contains a walkthrough of the Edge Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.
+This section contains a walk-through of the Edge Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.
 
-###Walkthrough
-1. Open the analyst view for DNS Suspicious DNS: [http://"_server-ip_":8889/files/dns/index_sdns.html](http://"<server-ip>:8889/files/dns/index_sdns.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
+###Walk-through
+1. Open the analyst view for DNS Suspicious DNS: [http://"_server-ip_":8889/files/ui/dns/suspicious.html](http://"<server-ip>:8889/files/ui/dns/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
      
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sc1.jpg)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_sc01.jpg)   
 
 2. "Suspicious DNS" frame:
   
-  On the upper left of the image, this frame shows the top 250 suspicious DNS from the Machine Learning (ML) output.
+  Located at the top left of the Web page, this frame shows the top 250 suspicious DNS from the Machine Learning (ML) output.
 
-  1. By moving the mouse over a suspicious DNS, you will highlight the entire row as well as start a blur effect that allows you to quickly identify current connection.
-  2. As soon as you put your mouse over the shield and globe icons, you will get extra information for reputation.
-  3. By clicking on a suspicious DNS, you will highlight current row as well as the node from network view (top right), and a log extract will appear in the detail view (lower right). If there is any additional traffic that is part of the communication it will appear along with the details of the suspicious DNS.
+  1. By moving the mouse over a suspicious DNS, you will highlight the entire row as well as a blur effect that allows you to quickly identify current connection within the Network View frame.
+  2. Shield icon. Represents the output for any Reputation Services results that has been enabled, user can mouse over in order to obtain additional information. The icon will change its color depending upon the results from specific reputation services.
+  3. By selecting on a Suspicious DNS record, you will highlight current row as well as the node from Network View frame. In addition Details frame will be populated with additional communications directed to the same DNS record.
 
 3. "Network View" frame:
   
-  A graphic representation of the "Suspicious DNS" frame is shown on the upper right of the image.
+  Located in the top right corner, Network View is a graphic representation of the "Suspicious DNS".
 
-  1. As soon as you move your mouse over a node, a dialog shows up with extra information.
-  2. A primary mouse click will bring a chords diagram into the detail view (lower right).
+  1. As soon as you move your mouse over a node, a dialog shows up providing additional information.
+  2. Diamonds represents DNS records and circles represents IP addresses communicating to the respective DNS record
+  2. A primary mouse click in an IP Address (circle) will bring a diagram within Details frame, providing all the Domain Name records queried by that particular IP Address
   3. A secondary mouse click uses the node information to filter suspicious data.
 
 4. "Detail View" frame:
   
-  When looking at the lower right of the images you can look at a frame showing extra information for the selected connection.
+  Located at the bottom right corner of the Web page. It provides additional information for the selected connection.
 
   Detail View frame has two modes:
-  - Log extract.
-  - Dendrogram diagram.
+  - Table details (when you select a record in the Suspicious frame).
+  - Dendrogram diagram (when you select an IP address in the Network View frame)
     
 5. "Notebook" frame.  
   Initialize and load Jupyter notebook by selecting "Run All" from the Cell menu of the Jupyter notebook.  
