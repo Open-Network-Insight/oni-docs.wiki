@@ -2,11 +2,11 @@
 This section contains a walk-through of the Edge Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.
 
 ###Walk-through
-1. Open the analyst view for DNS Suspicious DNS: [http://"_server-ip_":8889/files/ui/dns/suspicious.html](http://"<server-ip>:8889/files/ui/dns/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
+**1. Open the analyst view** for DNS Suspicious DNS: [http://"_server-ip_":8889/files/ui/dns/suspicious.html](http://"<server-ip>:8889/files/ui/dns/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
      
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_sc01.jpg)   
 
-2. The Suspicious frame
+**2. The Suspicious frame**
   
   Located at the top left of the Web page, this frame shows the top 250 suspicious DNS from the Machine Learning (ML) output.
 
@@ -14,7 +14,7 @@ This section contains a walk-through of the Edge Investigation analyst view. The
   2. Shield icon. Represents the output for any Reputation Services results that has been enabled, user can mouse over in order to obtain additional information. The icon will change its color depending upon the results from specific reputation services.
   3. By selecting on a Suspicious DNS record, you will highlight current row as well as the node from Network View frame. In addition Details frame will be populated with additional communications directed to the same DNS record.
 
-3. The Network View frame
+**3. The Network View frame**
   
   Located at the top right corner, Network View is a graphic representation of the "Suspicious DNS".
 
@@ -23,7 +23,7 @@ This section contains a walk-through of the Edge Investigation analyst view. The
   2. A primary mouse click in an IP Address (circle) will bring a diagram within Details frame, providing all the Domain Name records queried by that particular IP Address
   3. A secondary mouse click uses the node information to filter suspicious data.
 
-4. "Detail View" frame:
+**4. The Details frame**
   
   Located at the bottom right corner of the Web page. It provides additional information for the selected connection.
 
@@ -31,7 +31,7 @@ This section contains a walk-through of the Edge Investigation analyst view. The
   - Table details (when you select a record in the Suspicious frame).
   - Dendrogram diagram (when you select an IP address in the Network View frame)
     
-5. The Notebook frame  
+**5. The Notebook frame**
 
   This frame contains an initialized Jupyter Notebook. The main function is to allow the Analyst to score IP Addresses and DNS records with different values. In order to assign a risk to a specific connection, select it using a combination of all the combo boxes, select the correct risk rating (1=High risk, 2 = Medium/Potential risk, 3 = Low/Accepted risk) and click Score button. Selecting a value from each list will narrow down the coincidences, therefore if the analyst wishes to score all connections with one same relevant attribute (i.e. ip address 10.1.1.1), then select only the combo boxes that are relevant and leave the rest at the first row at the top.
 
