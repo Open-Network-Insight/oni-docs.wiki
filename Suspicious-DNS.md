@@ -2,7 +2,7 @@
 This section contains a walk-through of the Suspicious Connects Web Page. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
 
 ###Walk-through
-**1. Open the analyst view** for DNS Suspicious DNS: [http://"_server-ip_":8889/files/ui/dns/suspicious.html](http://"<server-ip>:8889/files/ui/dns/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
+**1. Open the analyst view** for Suspicious DNS: [http://"_server-ip_":8889/files/ui/dns/suspicious.html](http://"<server-ip>:8889/files/ui/dns/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
      
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_sc01.jpg)   
 
