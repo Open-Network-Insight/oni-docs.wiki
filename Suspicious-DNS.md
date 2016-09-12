@@ -16,7 +16,7 @@ This section contains a walk-through of the Edge Investigation analyst view. The
 
 3. The Network View frame
   
-  Located in the top right corner, Network View is a graphic representation of the "Suspicious DNS".
+  Located at the top right corner, Network View is a graphic representation of the "Suspicious DNS".
 
   1. As soon as you move your mouse over a node, a dialog shows up providing additional information.
   2. Diamonds represents DNS records and circles represents IP addresses communicating to the respective DNS record
