@@ -1,14 +1,14 @@
 ### Purpose and Audience
-This section contains a walkthrough of Threat Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.  
+This section contains a walk-through of Threat Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.  
 Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.  
 Users will select a day to investigate, starting at the Suspicious Connects section to later get to the detailed analysis performed with a Threat Investigation Jupyter notebook.
 
-###Walkthrough
-1. Log in to the analyst view for DNS Suspicious Connects. Select the date that you want to review. Your view should now look like this:  
+###Walk-through
+1. Open the analyst view for DNS Suspicious Connects. Select the date that you want to review. Your view should now look like this:  
     
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sc1.jpg)   
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_sc01.jpg)   
 
-  **Note:** The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to [DNS Suspicious Connects Analyst View ](https://github.com/Open-Network-Insight/open-network-insight/wiki/Suspicious%20DNS) walkthrough.  
+The analyst must previously score the suspicious connections before moving into Threat Investigation View, please refer to [DNS Suspicious Connects Analyst View ](https://github.com/Open-Network-Insight/oni-docs/wiki/Suspicious%20DNS) walk-through.  
   
 2. Select **DNS > Threat Investigation** from Open Network Insight Menu.  
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_ti1.jpg) 
