@@ -1,5 +1,5 @@
 
-###Walkthrough  
+###Walk-through  
 1. Select the option **DNS > Story Board** from Open Network Insight Menu.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sb_tit1.JPG) 
