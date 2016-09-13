@@ -33,7 +33,7 @@ If multiple IP Addresses connects to a particular Proxy Threat (URL) you can scr
 
 **Timeline**
 
-Data source file: `timeline-{id}.tsv`
+Data source file: `timeline-{id}.tsv`  
  Timeline is created using the connections found during the Threat Investigation process. It will display 'clusters' of IP connections to the Proxy Record (URL), grouped by time; showing an overall idea of the times during the day with the most activity. You can zoom in or out into the graphs timeline using your mouse scroll. The number next to the IP Address represents the quantity of connections made from that particular IP to the Proxy Record in the displayed time.
 
 ![]( https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_sb05.jpg)
