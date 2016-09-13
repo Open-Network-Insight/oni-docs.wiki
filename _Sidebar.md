@@ -30,11 +30,13 @@
   * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
     * [Threat Investigation – Analyst View](Threat Investigation)
-    * [Story Board](Story Board)
+    * [Storyboard](Story Board)
     * [Ingest Summary – Analyst View](Ingest Summary)
   * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Story Board](DNS Story Board) 
+    * [Storyboard](DNS Story Board) 
   * Proxy
     * [Suspicious Proxy - Analyst View](Suspicious Proxy)
+    * [Threat Investigation - Analyst View](Proxy Threat Investigation)
+    * [Storyboard](Proxy Story Board)
