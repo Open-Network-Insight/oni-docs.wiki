@@ -6,7 +6,7 @@
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop)
 * [Deployment Guide](Deployment Guide)
 * [Installation Guide](Installation Guide)
-  * Step 0: Initial Configuration
+  * Initial Configuration
      * [Configure User Accounts](Configure User Accounts)
      * [Edit Solution Configuration](Edit Solution Configuration).
      * [Setup HDFS](Setup HDFS)
