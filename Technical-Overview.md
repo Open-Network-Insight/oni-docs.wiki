@@ -1,6 +1,6 @@
 Open Network Insight is a solution built to leverage strong technology in both “big data” and scientific computing disciplines. While the solution solves problems end-to-end, components may be leveraged individually or integrated into other solutions. All components can output data in CSV format, maximizing interoperability.
 
-![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/technical_overview.bmp)
+![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_technical_overview.jpg)
 
 **Parallel Ingest Framework**. 
 The system uses decoders, optimized from open source, that decode binary flow and packet data, then loading into HDFS and data structures inside Hadoop. The decoded data is stored in multiple formats so it is available for searching, use by machine learning, transfer to law enforcement, or inputs to other systems.
