@@ -36,4 +36,5 @@
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
     * [Story Board](DNS Story Board) 
-  * Proxy     
+  * Proxy
+    * [Suspicious Proxy - Analyst View](Suspicious Proxy)
