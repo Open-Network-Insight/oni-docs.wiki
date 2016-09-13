@@ -1,7 +1,7 @@
 ###Walk-through  
 1. Select the option **Proxy > Story Board** from Open Network Insight Menu.
 
-  ![] https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_sb01.jpg) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_sb01.jpg) 
  
 3. Your view should look something like this, depending on how may threats you have analyzed and commented on the Threat Analysis for that day. You can select a different date from the calendar.  
 
