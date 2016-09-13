@@ -14,10 +14,10 @@ Below is what the default configuration file looks like:
     UINODE='node03'
     MLNODE='node04'
     GWNODE='node16'
-    DBNAME='duxbury'
+    DBNAME='oni'
 
     #hdfs - base user and data source config
-    HUSER='/user/duxbury'
+    HUSER='/user/oni'
     DSOURCES='flow'
     DFOLDERS=('binary' 'csv' 'hive' 'stage')
     DNS_PATH=${HUSER}/${DSOURCE}/hive/y=${YR}/m=${MH}/d=${DY}/
@@ -35,7 +35,7 @@ Below is what the default configuration file looks like:
     KRB_USER=
 
     #local fs base user and data source config
-    LUSER='/home/duxbury'
+    LUSER='/home/oni'
     LPATH=${LUSER}/ml/${DSOURCE}/${FDATE}
     RPATH=${LUSER}/ipython/user/${FDATE}
     LDAPATH=${LUSER}/ml/oni-lda-c
@@ -71,7 +71,7 @@ The following variables are needed throughout the ML pipeline:
 * **PROXY_PATH** – the path to the proxy records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
 * **HPATH** – Where output from the ML analysis will be stored.
 * **KRB_AUTH** – (default: false) turn Kerberos authentication features on/off
-* **KINITPATH** -
+* **KINITPATH** - 
 * **KINITOPTS** -
 * **KEYTABPATH** -
 * **KRB_USER** -
@@ -79,7 +79,7 @@ The following variables are needed throughout the ML pipeline:
 * **LPATH** – the local path for the ML intermediate and final results, dynamically built when the pipeline runs
 * **RPATH** – the path on the Operational Analytics node where the pipeline output will be delivered
 * **LDAPATH** – Path the directory containing the oni-lda-c executable and configuration files.
-* **LIPATH** –
+* **LIPATH** – local ingest path
 * **SPK_EXEC** – number of spark executors
 * **SPK_EXEC_MEM** – size (in MB) of spark executor
 * **MPI_CMD** - command to execute MPI
