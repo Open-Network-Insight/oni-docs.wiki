@@ -37,7 +37,3 @@
     * [Suspicious Proxy – Analyst View](Suspicious Proxy)  
     * [Threat Investigation – Analyst View](Proxy Threat Investigation)
     * [Storyboard](Proxy Story Board)    
-* [Development Guide](Development-Guide)
-   * [Ingest](Ingest-Development-Guide)
-   * [Machine Learning](ML-Dev-Guide)
-   * [Operational Analytics](OA-Dev-Guide)
