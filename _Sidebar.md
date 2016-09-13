@@ -4,10 +4,6 @@
 * [Planning Guide](Planning Guide)  
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop)
-* [Development Guide](Development-Guide) 
-   * [Ingest](Ingest-Development-Guide)
-   * [Machine Learning](ML-Dev-Guide)
-   * [Operational Analytics](OA-Dev-Guide)
 * [Deployment Guide](Deployment Guide)
 * [Installation Guide](Installation Guide)
   * Step 0: Initial Configuration
