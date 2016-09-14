@@ -12,7 +12,7 @@ The installation section contains the detailed steps to build, install, and conf
    * [Install Prerequisites](Install ML Prerequisites).
    * [Install and Configure ML](Install and Configure ML)
    * [Validate](Validate ML)
-* Step 3: Operational Analytics Component Installation
+* Operational Analytics Component Installation
    * [Install Prerequisites](Install OA Prerequisites)
    * [Install OA solution](Install OA Solution)
    * [Validate](Validate OA)
