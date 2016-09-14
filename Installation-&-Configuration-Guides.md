@@ -11,7 +11,7 @@ The installation section contains the detailed steps to build, install, and conf
 * Machine Learning
    * [Install Prerequisites](Install ML Prerequisites).
    * [Installation & Configuration Guide](Install and Configure ML)
-   * [Validate](Validate ML)
+   * [Running ML](Running ML)
 * Operational Analytics Component Installation
    * [Install Prerequisites](Install OA Prerequisites)
    * [Install OA solution](Install OA Solution)
