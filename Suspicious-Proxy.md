@@ -52,7 +52,7 @@ This section contains a walk-through of the Suspicious Connects Web Page. The in
     
 **5. The Notebook frame**
 
-  This frame contains an initialized Jupyter Notebook. The main function is to allow the Analyst to score Proxy records with different values. In order to assign a risk to a specific connection, select it using a combination of all the combo boxes, select the correct risk rating (1=High risk, 2 = Medium/Potential risk, 3 = Low/Accepted risk) and click Score button. 
+  This frame contains an initialized Jupyter Notebook. The main function is to allow the Analyst to score Proxy records with different values. In order to assign a risk to a specific connection, select the correct rating (1=High risk, 2 = Medium/Potential risk, 3 = Low/Accepted risk) and click Score button. 
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_sc10.jpg)
 
@@ -60,7 +60,7 @@ This section contains a walk-through of the Suspicious Connects Web Page. The in
   Pressing the 'Score' button will find all exact matches of the selected threat (Proxy Record) in the `proxy_scores.csv` file and update them with the selected rating value. These results are temporarily stored in the `score_tmp.csv` file and copied back to the `proxy_scores.csv` file at the end of the process.  
 
 ####The Save button
-  Analyst must use Save button in order to permanently store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
+  Analyst must use Save button in order to store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
   A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
   - LPATH  
   - MLNODE  
