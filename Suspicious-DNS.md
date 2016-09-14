@@ -42,7 +42,7 @@ This section contains a walk-through of the Suspicious Connects Web Page. The in
   You can score a large set of similar or coincident queries by entering a keyword in the "Quick Scoring" text field and then select a severity value from the radiobutton list. The value entered here will only search for matches on the `dns_qry_name` name column. "Quick Scoring" text field has precedence over any selection made on the lists.
 
 ####The Save button
-  Analyst must use Save button in order to permanently store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
+  Analyst must use Save button in order to store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
   A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
   - LPATH  
   - MLNODE  
