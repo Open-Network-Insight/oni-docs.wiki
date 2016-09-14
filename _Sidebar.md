@@ -17,7 +17,7 @@
   * Machine Learning
      * [Install Prerequisites](Install ML Prerequisites).
      * [Install and Configure ML](Install and Configure ML)
-     * [Validate](Validate ML)
+     * [Running](Running ML)
   * Operational Analytics Component Installation
      * [Install Prerequisites](Install OA Prerequisites).
      * [Install OA solution](Install OA Solution)
