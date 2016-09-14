@@ -5,7 +5,7 @@
    * [Deployment Option 1: Pure Hadoop](Pure Hadoop)
    * [Deployment Option 2: Hybrid Hadoop / Virtual](Hybrid Hadoop)
 * [Deployment Guide](Deployment Guide)
-* [Installation Guide](Installation Guide)
+* [Installation & Configuration Guides](Installation & Configuration Guides)
   * Initial Configuration
      * [Configure User Accounts](Configure User Accounts)
      * [Edit Solution Configuration](Edit Solution Configuration).
