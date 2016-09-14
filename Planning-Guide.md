@@ -8,4 +8,4 @@ The planning section provides an understanding of the capabilities and general d
 **Deployment Options**
 
 1. [Pure Hadoop](Pure Hadoop)
-2. [Hybrid Hadoop / Virtual](Hyrbid Hadoop)
+2. [Hybrid Hadoop / Virtual](Hybrid Hadoop)
