@@ -7,7 +7,7 @@ The installation section contains the detailed steps to build, install, and conf
    * [Edit Solution Configuration](Edit Solution Configuration)
    * [Setup HDFS](Setup HDFS)  
 * Ingest Component 
-   * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/blob/dev/README.md)
+   * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/dev#open-network-insight-ingest-framework)
 * Machine Learning
    * [Install Prerequisites](Install ML Prerequisites).
    * [Install and Configure ML](Install and Configure ML)
