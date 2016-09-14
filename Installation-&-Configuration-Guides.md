@@ -13,6 +13,6 @@ The installation section contains the detailed steps to build, install, and conf
    * [Installation & Configuration Guide](Install and Configure ML)
    * [Running ML](Running ML)
 * Operational Analytics Component Installation
-   * [Install Prerequisites](Install OA Prerequisites)
-   * [Install OA solution](Install OA Solution)
-   * [Validate](Validate OA)
+   * [Installation Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/blob/dev_oa_documentation/oa/INSTALL.md#oni-operational-analytics)
+   * [Components Configuration Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/tree/dev_oa_documentation/oa/components#components)
+   * [Installation Guide - User Interface](https://github.com/Open-Network-Insight/oni-oa/blob/dev/ui/INSTALL.md#installation-guide)
