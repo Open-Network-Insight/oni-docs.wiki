@@ -18,7 +18,8 @@ Select **Proxy > Threat Investigation** from Open Network Insight Menu.
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_ti02.jpg)   
   
 ####Expanded Search
-Select any value from the list and press the "Search" button. The system will execute a query to the _proxy_ table, looking into the raw data initially collected to find additional activity for the selected Proxy Record. Results will be extracted and displayed in a table. If an expanded search was previously executed on this Proxy Record, the system will extract the results from the preexisting file to reduce the execution time by avoiding another query to the table. Query execution time is long and will vary depending on whether Hive or Impala is being used, so please monitor the notebooks status icon for completion. The quantity of results displayed on screen can be set by modifying the _top\_results_ variable.
+Select any value from the list and press the "Search" button. The system will execute a query to the _proxy_ table, looking into the raw data initially collected to find additional activity for the selected Proxy Record. Results will be extracted and displayed in a table. If an expanded search was previously executed on this Proxy Record, the system will extract the results from the preexisting file to reduce the execution time by avoiding another query to the table. Query execution time is long and will vary depending on whether Hive or Impala is being used, so please monitor the notebooks status icon for completion. The quantity of results displayed on screen can be set by modifying the _top\_results_ variable, additional information on how to modify this variable can be found [here](https://github.com/Open-Network-Insight/oni-docs/wiki/Proxy%20Threat%20Investigation)
+
 
 ![]( https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_ti03.jpg)
 
