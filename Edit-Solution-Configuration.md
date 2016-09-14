@@ -71,10 +71,10 @@ The following variables are needed throughout the ML pipeline:
 * **PROXY_PATH** – the path to the proxy records in Hive; this will be dynamically built within the pipeline with values for ${YR}, ${MH} and ${DY}
 * **HPATH** – Where output from the ML analysis will be stored.
 * **KRB_AUTH** – (default: false) turn Kerberos authentication features on/off
-* **KINITPATH** - 
-* **KINITOPTS** -
-* **KEYTABPATH** -
-* **KRB_USER** -
+* **KINITPATH** - path to the kinit binary file
+* **KINITOPTS** - additional options to the kinit command
+* **KEYTABPATH** - keytab file path
+* **KRB_USER** - kerberos user
 * **LUSER** – the local filesystem path for the solution, ‘/home/_**solution-user**_/’
 * **LPATH** – the local path for the ML intermediate and final results, dynamically built when the pipeline runs
 * **RPATH** – the path on the Operational Analytics node where the pipeline output will be delivered
