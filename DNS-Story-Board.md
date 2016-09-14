@@ -4,7 +4,7 @@
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/dns_sb_tit1.JPG) 
  
-3. Your view should look something like this, depending on how may threats you have analyzed and commented on the Threat Analysis for that day. You can select a different date from the calendar.  
+3. Your view should look something like this, depending on how many threats you have analyzed and commented on the Threat Analysis for that day. You can select a different date from the calendar.  
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_dns_sb01.jpg) 
 
