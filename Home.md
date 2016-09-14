@@ -35,4 +35,4 @@
     * [Suspicious Proxy – Analyst View](Suspicious Proxy)  
     * [Threat Investigation – Analyst View](Proxy Threat Investigation)
     * [Storyboard](Proxy Story Board)    
-* [Site Directory](Website Directory)
+
