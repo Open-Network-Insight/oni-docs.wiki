@@ -10,7 +10,7 @@ The installation section contains the detailed steps to build, install, and conf
    * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/dev#open-network-insight-ingest-framework)
 * Machine Learning
    * [Install Prerequisites](Install ML Prerequisites).
-   * [Install and Configure ML](Install and Configure ML)
+   * [Installation & Configuration Guide](Install and Configure ML)
    * [Validate](Validate ML)
 * Operational Analytics Component Installation
    * [Install Prerequisites](Install OA Prerequisites)
