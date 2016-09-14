@@ -76,7 +76,7 @@ In order to assign a risk to a specific connection, select it using a combinatio
 When the Analyst click on the Score button, the action will find all coincidences exactly matching the selected values and update their score to the rating selected in the radio button list.
 
 ##### The Save button  
-  Analyst must use Save button in order to permanently store the scored connections. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page, including from the lists in the notebook. 
+  Analyst must use Save button in order to store the scored connections. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page, including from the lists in the notebook. 
   This will also reorder the _flow\_scores.csv_ file to move all scored connections to the end of the file and sort the rest by severity value. 
   A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
   - LPATH  
