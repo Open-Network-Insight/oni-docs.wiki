@@ -10,18 +10,16 @@
      * [Configure User Accounts](Configure User Accounts)
      * [Edit Solution Configuration](Edit Solution Configuration).
      * [Setup HDFS](Setup HDFS)
-  * Ingest Component Installation
-     * [Install Prerequisites](Install Ingest Prerequisites)
-     * [Install and Configure Ingest](Install and Configure Ingest)
-     * [Validate](Validate ingest)
-  * Machine Learning
-     * [Install Prerequisites](Install ML Prerequisites).
-     * [Install and Configure ML](Install and Configure ML)
-     * [Running ML](Running ML)
-  * Operational Analytics Component Installation
-     * [Install Prerequisites](Install OA Prerequisites).
-     * [Install OA solution](Install OA Solution)
-     * [Validate](Validate OA)
+* Ingest Component 
+   * [Installation & Configuration Guide](https://github.com/Open-Network-Insight/oni-ingest/tree/dev#open-network-insight-ingest-framework)
+* Machine Learning
+   * [Install Prerequisites](Install ML Prerequisites).
+   * [Installation & Configuration Guide](Install and Configure ML)
+   * [Running ML](Running ML)
+* Operational Analytics Component Installation
+   * [Installation Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/blob/dev_oa_documentation/oa/INSTALL.md#oni-operational-analytics)
+   * [Components Configuration Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/tree/dev_oa_documentation/oa/components#components)
+   * [Installation Guide - User Interface](https://github.com/Open-Network-Insight/oni-oa/blob/dev/ui/INSTALL.md#installation-guide)
 * [User Guide](User Guide)
   * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
