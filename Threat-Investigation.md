@@ -1,6 +1,5 @@
 ### Purpose and Audience
-This section contains a walk-through of Threat Investigation analyst view. The intended audience are Security Analysts  responsible for reviewing the results for potential threats.  
-Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.
+This section contains a walk-through of the Threat Investigation analyst view. The intended audience is Security Analysts  responsible for reviewing the results for potential threats. The Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.
 Users will select a day to investigate, starting at the Suspicious Connects section to later get to the detailed analysis performed with a Threat Investigation Jupyter notebook.  
 
 ###Walk-through
@@ -21,8 +20,8 @@ Select **Flows > Threat Investigation** from Open Network Insight Menu.
 **Expanded search**
 
 You can select any IP from the list and click "Search" to view specific details about it. A query to the _flow_ table will be executed looking into the raw data initially collected to find all communication between this and any other IP Addresses during the day, collecting additional information, such as:
-  - max & avg amount of bytes sent/received  
-  - max & avg amount of packets sent/received  
+  - max & avg number of bytes sent/received  
+  - max & avg number of packets sent/received  
   - destination port  
   - source port  
   - first & last connection time  
@@ -39,9 +38,9 @@ add_geospatial_info()
 add_network_context() 
 ````
 The system will create three dictionaries, each containing:
-  - Inbound connections (When the suspicious IP acts only as destination)  
-  - Outbound connections (When the suspicious IP acts only as source)
-  - 2Way Connections (When the suspicious IP acts as both source and destination)   
+  - Inbound connections (when the suspicious IP acts only as destination)  
+  - Outbound connections (when the suspicious IP acts only as source)
+  - 2Way Connections (when the suspicious IP acts as both source and destination)   
 
 If an `iploc.csv` file is available, each dictionary will be updated with the geolocation data for each IP.  
 If a `network_context_1.txt` file is available, a description for each identified node will also be added to each dictionary.
@@ -49,7 +48,7 @@ If a `network_context_1.txt` file is available, a description for each identifie
 The connections dictionary will be separated into two smaller dictionaries, each containing
   - Top 'n' IP's per number of connections.
   - Top 'n' IP's per bytes transferred.  
-The amount of results stored in the dictionaries (n) can be set by updating the value of the _top_results_ variable.  
+The number of results stored in the dictionaries (n) can be set by updating the value of the _top_results_ variable.  
 
 **Save Comments**
 
@@ -77,7 +76,7 @@ details_inbound(anchor_ip,top_inbound_b)
   If no network context file is included, the dendrogram will only be 1 level deep, but if a network context file is included, additional levels will be added to the dendrogram to break down the threat activity.  
 **Output:** `dendro-<ip>.json`
 
-`details_inbound()` - This function executes a query to the _flow_ table, to find additional details on the IP under investigation and its connections grouping them by time; so the result will be a graph showing the amount of connections happening in a customizable timeframe.  
+`details_inbound()` - This function executes a query to the _flow_ table, to find additional details on the IP under investigation and its connections grouping them by time; so the result will be a graph showing the number of connections occurring in a customizable timeframe.  
 **Output:** `sbdet-<ip>.tsv`
 
 `add_threat()` - This function updates/creates the `threats.csv` file, appending a new line for every threat analyzed. This file will serve as an index for the Story Board and is displayed in the 'Executive Threat Briefing' panel.  
