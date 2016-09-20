@@ -2,7 +2,7 @@ Suspicious Proxy
 
 ### Purpose and Audience
 
-This section contains a walk-through of the Suspicious Connects Web Page. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
+This section contains a walk-through of the Suspicious Connects Web Page. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
 
 ###Walk-through
 **1. Open the analyst view** for Suspicious Proxy: [http://"_server-ip_":8889/files/ui/proxy/suspicious.html](http://"<server-ip>:8889/files/ui/proxy/suspicious.html). Select the date that you want to review (defaults to current date). Your screen should now look like this:
@@ -60,7 +60,7 @@ This section contains a walk-through of the Suspicious Connects Web Page. The in
   Pressing the 'Score' button will find all exact matches of the selected threat (Proxy Record) in the `proxy_scores.csv` file and update them with the selected rating value. These results are temporarily stored in the `score_tmp.csv` file and copied back to the `proxy_scores.csv` file at the end of the process.  
 
 ####The Save button
-  Analyst must use Save button in order to store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
+  Analysts must use the Save button in order to store the scored records. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page. 
   A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
   - LPATH  
   - MLNODE  
