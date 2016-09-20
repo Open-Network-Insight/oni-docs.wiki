@@ -1,5 +1,5 @@
 ## Purpose and Audience
-This section contains a walk-through of the Suspicious Connects Web Page. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
+This section contains a walk-through of the Suspicious Connects Web Page. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
 
 Open the analyst view for Suspicious Connects Web Page: [http://"_server-ip_":8889/files/index_sconnects.html](http://"<server-ip>:8889/files/index_sconnects.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
     
@@ -13,8 +13,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
 ### The Suspicious frame
   
-  Located in the top left corner of the Suspicious Connects Web Page.
-  This frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
+  Located in the top left corner of the Suspicious Connects Web Page, this frame presents the Top 250 Suspicious Connections in a table format based on Machine Learning (ML) output.
   These are the columns depicted in this table:
   * Rank - ML output rank
   * Time - Time received field for Netflow record
@@ -28,7 +27,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
 #### Additional functionality in Suspicious frame
 
-  1. By selecting an specific row within the Suspicious frame, the connection in the Network View will be highlighted
+  1. By selecting a specific row within the Suspicious frame, the connection in the Network View will be highlighted
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc2.jpg)
 
@@ -57,7 +56,7 @@ Suspicious Connects Web Page contains 4 frames with different functions and info
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc7.jpg)
 
-  2. A primary mouse click over one of the nodes will bring a chords diagram into the Details frame. The chord diagram is a graphical representation in between the selected node with other nodes within Suspicious Connects records, providing Avg Bytes From & To. You can move your mouse over an IP to get additional information. In addition, drag the chords graph to change its orientation.
+  2. A primary mouse click over one of the nodes will bring a chord diagram into the Details frame. The chord diagram is a graphical representation of the connections between the selected node and other nodes within Suspicious Connects records, providing Avg, Bytes From & To. You can move your mouse over an IP to get additional information. In addition, drag the chord graph to change its orientation.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc8.jpg)
 
@@ -73,10 +72,10 @@ In order to assign a risk to a specific connection, select it using a combinatio
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sc10.jpg)
 
 ##### The Score button
-When the Analyst click on the Score button, the action will find all coincidences exactly matching the selected values and update their score to the rating selected in the radio button list.
+When the Analyst clicks on the Score button, the action will find all coincidences exactly matching the selected values and update their score to the rating selected in the radio button list.
 
 ##### The Save button  
-  Analyst must use Save button in order to store the scored connections. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page, including from the lists in the notebook. 
+  Analysts must use Save button in order to store the scored connections. After you click it, the rest of the frames in the page will be refreshed and the connections that you already scored will disappear on the suspicious connects page, including from the lists in the notebook. 
   This will also reorder the _flow\_scores.csv_ file to move all scored connections to the end of the file and sort the rest by severity value. 
   A shell script will be executed to copy the file with the scored connections to the ML Node and specific path. The   following values will be obtained from the .conf file:  
   - LPATH  
