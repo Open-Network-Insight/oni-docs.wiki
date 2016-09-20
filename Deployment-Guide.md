@@ -27,15 +27,15 @@ Six subcomponents are installed on the edge server:
 * nfdump (http://nfdump.sourceforge.net/): a set of utilities for capturing and decoding flow data.
 * tshark: (packet only) a CLI component of wireshark (https://www.wireshark.org/) for decoding packet data
 * rabbitMQ – message queueing framework
-* ingest workflow – bash script or Oozie workflow
-* ingest master and workers – python code for data ingest
-* ingest directory structure – local file system
+* Ingest workflow – bash script or Oozie workflow
+* Ingest master and workers – python code for data ingest
+* Ingest directory structure – local file system
 
 There are also required changes to the Hadoop configuration:
 
-* create HDFS path for binary data
-* create HDFS path for Hive tables
-* create solution Hive tables(staging, search)
+* Create HDFS path for binary data
+* Create HDFS path for Hive tables
+* Create solution Hive tables(staging, search)
 
 _**Machine Learning (ML)**_
 
