@@ -1,6 +1,5 @@
 ### Purpose and Audience
-This section contains a walk-through of Threat Investigation analyst view. The intended audience is Security Analysts  responsible for reviewing the results for potential threats.  
-Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.  
+This section contains a walk-through of the Threat Investigation analyst view. The intended audience is Security Analysts  responsible for reviewing the results for potential threats. The Threat Investigation notebook provides a way to perform a more detailed analysis of the connections previously scored as high risk.  
 Users will select a day to investigate, starting at the Suspicious Connects section to later get to the detailed analysis performed with a Threat Investigation Jupyter notebook.
 
 ###Walk-through
