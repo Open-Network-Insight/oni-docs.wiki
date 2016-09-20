@@ -1,5 +1,5 @@
 ###Purpose and Audience
-This section contains a walk-through of the Storyboard analyst view. The intended audience are Security Analysts responsible for reviewing the results for potential threats.
+This section contains a walk-through of the Storyboard analyst view. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
 
 ###Walk-through  
 1. Select the option **Flow > Story Board** from Open Network Insight Menu.
