@@ -46,7 +46,7 @@ In addition, a web form is displayed under the title of 'Threat summary', where 
   of the form. This file is used at the Storyboard section to display all the comments entered by the user, as well it will serve as a index of the threats analyzed.   
   
 ####Continue to the Storyboard.  
-Once you have saved comments on any suspicious IP or domain, you can continue to the [Storyboard](https://github.com/Open-Network-Insight/open-network-insight/wiki/DNS%20Storyboard) to check the results.  
+Once you have saved comments on any suspicious IP or domain, you can continue to the [Storyboard](https://github.com/Open-Network-Insight/oni-docs/wiki/DNS%20Storyboard) to check the results.  
 
  
 **Input files**
