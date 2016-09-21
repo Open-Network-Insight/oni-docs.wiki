@@ -25,15 +25,15 @@
   * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
     * [Threat Investigation – Analyst View](Threat Investigation)
-    * [Storyboard](Story Board)
+    * [Storyboard](Storyboard)
     * [Ingest Summary – Analyst View](Ingest Summary)
   * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
     * [Threat Investigation – Analyst View](DNS Threat Investigation)
-    * [Storyboard](DNS Story Board)    
+    * [Storyboard](DNS Storyboard)    
   * Proxy
     * [Suspicious Proxy – Analyst View](Suspicious Proxy)  
     * [Threat Investigation – Analyst View](Proxy Threat Investigation)
-    * [Storyboard](Proxy Story Board)    
+    * [Storyboard](Proxy Storyboard)    
 * [ONI Demo](https://github.com/Open-Network-Insight/oni-demo#running-demo-on-docker)
 
