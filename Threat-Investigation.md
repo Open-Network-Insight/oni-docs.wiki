@@ -59,7 +59,7 @@ Click on the Save button after entering the data to write it into a CSV file, wh
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_ti03.jpg)
 
-After creating the csv file with the analysis description, the following functions will generate all graphs and diagrams related to the IP under investigation, to populate the Story board Analyst view.
+After creating the csv file with the analysis description, the following functions will generate all graphs and diagrams related to the IP under investigation, to populate the Storyboard Analyst view.
 ```
 generate_attack_map_file(anchor_ip, top_inbound_b, outbound, twoway)
 generate_stats(anchor_ip, top_inbound_b, outbound, twoway, threat_name)
