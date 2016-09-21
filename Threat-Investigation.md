@@ -72,21 +72,21 @@ details_inbound(anchor_ip,top_inbound_b)
 `generate_stats()` - This will create the horizontal bar graph for the Impact Analysis. This will represent the number of inbound, outbound and twoway connections found.  
 **Output:** `stats-<ip>.json`
 
-`generate_dendro()` - This function creates a file linking all different IP's that have connected to the IP under investigation, this will be displayed in the Story Board under the Incident Progression panel as a dendrogram.  
+`generate_dendro()` - This function creates a file linking all different IP's that have connected to the IP under investigation, this will be displayed in the Storyboard under the Incident Progression panel as a dendrogram.  
   If no network context file is included, the dendrogram will only be 1 level deep, but if a network context file is included, additional levels will be added to the dendrogram to break down the threat activity.  
 **Output:** `dendro-<ip>.json`
 
 `details_inbound()` - This function executes a query to the _flow_ table, to find additional details on the IP under investigation and its connections grouping them by time; so the result will be a graph showing the number of connections occurring in a customizable timeframe.  
 **Output:** `sbdet-<ip>.tsv`
 
-`add_threat()` - This function updates/creates the `threats.csv` file, appending a new line for every threat analyzed. This file will serve as an index for the Story Board and is displayed in the 'Executive Threat Briefing' panel.  
+`add_threat()` - This function updates/creates the `threats.csv` file, appending a new line for every threat analyzed. This file will serve as an index for the Storyboard and is displayed in the 'Executive Threat Briefing' panel.  
 **Output:** `threats.csv`
 
 Each function will print a message to let you know if its output file was successfully updated.
 
-**Continue to the Story Board**
+**Continue to the Storyboard**
 
-Once you have saved comments on any suspicious IP, you can continue to the [Story Board](https://github.com/Open-Network-Insight/oni-docs/wiki/Story%20Board) to check the results.  
+Once you have saved comments on any suspicious IP, you can continue to the [Storyboard](https://github.com/Open-Network-Insight/oni-docs/wiki/Storyboard) to check the results.  
 
 **Input files**  
 ```
