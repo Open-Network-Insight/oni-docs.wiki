@@ -8,7 +8,7 @@ This section contains a walk-through of the Storyboard analyst view. The intende
  
 2. Your view should look something like this, depending on the IP's you have analyzed on the Threat Analysis for that day. You can select a different date from the calendar.  
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/flow_sb_1.JPG) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sb02.jpg) 
 3. Review the results:  
 
   **Executive Threat Briefing**  
