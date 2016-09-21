@@ -3,7 +3,7 @@ This section contains a walk-through of the Threat Investigation analyst view. T
 Users will select a day to investigate, starting at the Suspicious Connects section to later get to the detailed analysis performed with a Threat Investigation Jupyter notebook.  
 
 ###Walk-through
-Access the analyst view for suspicious connects: [http://"_server-ip_":8889/files/index_sconnects.html](http://"server-ip:8889/files/index_sconnects.html). Select the date that you want to review. Your screen should now look like this:
+Access the analyst view for suspicious connects: [http://“server-ip":8889/files/ui/flow/suspicious.html](http://“server-ip":8889/files/ui/flow/suspicious.html). Select the date that you want to review. Your screen should now look like this:
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1sc1.jpg)   
 
