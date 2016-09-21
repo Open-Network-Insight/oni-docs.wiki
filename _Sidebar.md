@@ -24,7 +24,7 @@
   * Flows
     * [Suspicious Connects – Analyst View](Suspicious Connects)
     * [Threat Investigation – Analyst View](Threat Investigation)
-    * [Storyboard](Story Board)
+    * [Storyboard](Storyboard)
     * [Ingest Summary – Analyst View](Ingest Summary)
   * DNS
     * [Suspicious DNS – Analyst View](Suspicious DNS)
