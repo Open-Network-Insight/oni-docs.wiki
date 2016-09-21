@@ -29,10 +29,10 @@ In addition, a web form is displayed under the title of 'Threat summary', where 
   ![]( https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_ti04.jpg)
  
   Clicking the "Save" button, will create/update the `threats.csv` file, adding a new line with the contents 
-  of the form. This file is used at the Story Board section to display all the comments entered by the user, as well it will serve as an index of the threats analyzed.   
+  of the form. This file is used at the Storyboard section to display all the comments entered by the user, as well it will serve as an index of the threats analyzed.   
   
-####Continue to the Story Board.  
-Once you have saved comments on any suspicious IP or domain, you can continue to the [Story Board](https://github.com/Open-Network-Insight/oni-docs/wiki/Proxy%20Story%20Board) to check the results.  
+####Continue to the Storyboard.  
+Once you have saved comments on any suspicious IP or domain, you can continue to the [Storyboard](https://github.com/Open-Network-Insight/oni-docs/wiki/Proxy%20Story%20Board) to check the results.  
 
  
 **Input files**
