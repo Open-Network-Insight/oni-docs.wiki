@@ -4,7 +4,7 @@ This section contains a walk-through of the Storyboard analyst view. The intende
 ###Walk-through  
 1. Select the option **Flow > Storyboard** from Open Network Insight Menu.
 
-  ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sb_tit1.JPG) 
+  ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_sb01.jpg) 
  
 2. Your view should look something like this, depending on the IP's you have analyzed on the Threat Analysis for that day. You can select a different date from the calendar.  
 
