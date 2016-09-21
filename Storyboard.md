@@ -2,7 +2,7 @@
 This section contains a walk-through of the Storyboard analyst view. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
 
 ###Walk-through  
-1. Select the option **Flow > Story Board** from Open Network Insight Menu.
+1. Select the option **Flow > Storyboard** from Open Network Insight Menu.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/master/images/sb_tit1.JPG) 
  
