@@ -1,7 +1,7 @@
 ## Purpose and Audience
 This section contains a walk-through of the Suspicious Connects Web Page. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
 
-Open the analyst view for Suspicious Connects Web Page: [http://“server-ip":8889/files/ui/flow/suspicious.html](http://server-ip:8889/files/ui/flow/suspicious.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
+Open the analyst view for Suspicious Connects Web Page:[http://“server-ip":8889/files/ui/flow/suspicious.html](http://server-ip:8889/files/ui/flow/suspicious.html). Select the date that you want to review (defaults to current date). Your view should look similar to the one below:
     
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1sc1.jpg)   
 
