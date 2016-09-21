@@ -18,8 +18,8 @@
      * [Installation & Configuration Guide](Install and Configure ML)
      * [Running ML](Running ML)
   * Operational Analytics & User Interface
-     * [Installation Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/blob/dev_oa_documentation/oa/INSTALL.md#oni-operational-analytics)
-     * [Components Configuration Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/tree/dev_oa_documentation/oa/components#components)
+     * [Installation Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/blob/dev/oa/INSTALL.md#oni-operational-analytics)
+     * [Components Configuration Guide - Operational Analytics](https://github.com/Open-Network-Insight/oni-oa/tree/dev/oa/components#components)
      * [Installation Guide - User Interface](https://github.com/Open-Network-Insight/oni-oa/blob/dev/ui/INSTALL.md#installation-guide)
 * [User Guide](User Guide)
   * Flows
