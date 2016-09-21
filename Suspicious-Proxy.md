@@ -1,5 +1,3 @@
-Suspicious Proxy
-
 ### Purpose and Audience
 
 This section contains a walk-through of the Suspicious Connects Web Page. The intended audience is Security Analysts responsible for reviewing the results for potential threats.
