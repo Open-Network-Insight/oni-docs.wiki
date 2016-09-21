@@ -1,5 +1,5 @@
 ###Walk-through  
-1. Select the option **Proxy > Story Board** from Open Network Insight Menu.
+1. Select the option **Proxy > Storyboard** from Open Network Insight Menu.
 
   ![](https://github.com/Open-Network-Insight/oni-docs/blob/ONI_1_1/images/1.1_proxy_sb01.jpg) 
  
